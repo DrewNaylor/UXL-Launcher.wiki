@@ -31,3 +31,5 @@ In addition to the requirements for simply running UXL Launcher, your computer r
 
 - [Microsoft Build Tools 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
 - [Windows PowerShell 5.0](https://www.microsoft.com/en-us/download/details.aspx?id=50395)
+
+If you would like to automatically build UXL Launcher from source, you can use my [UXL Autobuild Script](https://gist.github.com/DrewNaylor/22e3f1cded702fff494a46dabe643fde) (AKA UAS) Batch script to automatically download, build, and run the latest changes from the master branch. Do note that
