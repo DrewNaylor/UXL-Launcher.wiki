@@ -47,3 +47,9 @@ A: This project uses GitHub's issue tracker and as such requires all users to ha
 Q: I don't really care about source code; I just want the latest version of UXL Launcher.
 
 A: Here's a link to the [latest stable release](https://github.com/DrewNaylor/UXL-Launcher/releases/latest)!
+<br>
+<br>
+<br>
+Q: I don't know what I need to run UXL Launcher! Can you help me?
+
+A: I have created a [wiki page for the system requirements](../wiki/System-Requirements) that are required to run UXL Launcher.
