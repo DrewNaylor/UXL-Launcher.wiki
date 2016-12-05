@@ -10,7 +10,7 @@ UXL Launcher allows the user to launch Microsoft Office apps from one place inst
 <br>
 Q: That sounds like something I could use! How much does it cost?
 
-A: UXL Launcher is Free and Open Source Software (FOSS) both in freedom and price. This means you're allowed to download the software and use it at no charge at all. If you want to, you can also play around with the source code however you like and if you improve a feature, you're allowed to contribute back to the project.
+A: UXL Launcher is Free and Open Source Software (FOSS) both in freedom and price and is licensed under the Gnu GPL v3+ license. This means you're allowed to download the software and use it at no charge at all. If you want to, you can also play around with the source code however you like and if you improve a feature, you're allowed to contribute back to the project.
 <br>
 <br>
 <br>
@@ -23,3 +23,9 @@ A: I used VB.Net to develop the program.
 Q: VB.Net? I heard that it's not as good as C# for software development! Why did you use VB.Net?
 
 A: VB.Net isn't actually very different from C# and they're both compiled to the same language (.Net IL) in the end anyway so for Windows desktop app development it doesn't really matter. On the other hand, C# is better for game development with engines such as Unity.
+<br>
+<br>
+<br>
+Q: Alright. I believe you. But why did you use .Net in the first place? It makes bloated apps!
+
+A: UXL Launcher is, as of December 5, 2016, less than 1 MB in size.
