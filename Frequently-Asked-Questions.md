@@ -35,3 +35,9 @@ A: UXL Launcher is, as of December 5, 2016, less than 1 MB in size.
 Q: Less than 1 MB? That means UXL Launcher has very few features!
 
 A: Nope. It's just that UXL Launcher focuses on launching Microsoft Office software and does so in a code-efficient manner.
+<br>
+<br>
+<br>
+Q: Ok, I understand all these now. But what if I have a problem? How can I report bugs or request features?
+
+A: This project uses GitHub's issue tracker and as such requires all users to have a [free GitHub account](https://github.com/join) to submit issues. 
