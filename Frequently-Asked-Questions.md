@@ -29,3 +29,9 @@ A: VB.Net isn't actually very different from C# and they're both compiled to the
 Q: Alright. I believe you. But why did you use .Net in the first place? It makes bloated apps!
 
 A: UXL Launcher is, as of December 5, 2016, less than 1 MB in size.
+<br>
+<br>
+<br>
+Q: Less than 1 MB? That means UXL Launcher has very few features!
+
+A: Nope. It's just that UXL Launcher focuses on launching Microsoft Office software and does so in a code-efficient manner.
