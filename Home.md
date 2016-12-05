@@ -1,3 +1,5 @@
-Welcome to the UXL-Launcher wiki!
+## Welcome to the UXL Launcher wiki!
 
-There's not much here yet, but I found an article I want to share right here: [Install Picture Manager on Office 2013 or 2016.](https://github.com/DrewNaylor/UXL-Launcher/wiki/I-want-to-use-Office-Picture-Manager-but-I-don't-have-it.)
+This wiki is used as the Help system in UXL Launcher. The links in the sidebar will take you to individual pages. Below are links to pages you might be interested in.
+
+* [View list of known issues](../Known-issues)
