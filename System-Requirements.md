@@ -25,3 +25,6 @@ To run UXL Launcher, your computer requires the following:
 <br>
 ## System Requirements to build UXL Launcher from source
 
+To build UXL Launcher from source code, your computer requires the following:
+
+- 
