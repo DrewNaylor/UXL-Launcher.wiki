@@ -1,4 +1,4 @@
-## UXL Launcher System Requirements
+## System Requirements for running UXL Launcher
 
 To run UXL Launcher, your computer requires the following:
 
@@ -20,3 +20,8 @@ To run UXL Launcher, your computer requires the following:
 - To properly view the License and Acknowledgements in the About window, you'll need Internet Explorer.
 
 - Note that you might have problems with running this on corporate computers. The ClickOnce security settings are disabled in UXL Launcher due to Visual Studio building problems.
+<br>
+<br>
+<br>
+## System Requirements to build UXL Launcher from source
+
