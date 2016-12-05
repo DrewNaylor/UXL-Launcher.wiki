@@ -3,3 +3,4 @@
 This wiki is used as the Help system in UXL Launcher. The links in the sidebar will take you to individual pages. Below are links to pages you might be interested in.
 
 * [View list of known issues](../wiki/Known-issues)
+* [Bring back Office Picture Manager in Office 2013+](../wiki/Use-Office-Picture-Manager-in-Office-2013-)
