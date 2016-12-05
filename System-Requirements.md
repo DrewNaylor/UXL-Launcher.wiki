@@ -19,4 +19,4 @@ To run UXL Launcher, your computer requires the following:
 
 - To properly view the License and Acknowledgements in the About window, you'll need Internet Explorer.
 
-- Note that you might have problems with running this on corporate computers. The ClickOnce security settings are disabled in version 2.8 due to Visual Studio not building properly suddenly. They are enabled in versions 2.7 and 2.6.1.
+- Note that you might have problems with running this on corporate computers. The ClickOnce security settings are disabled in UXL Launcher due to Visual Studio building problems.
