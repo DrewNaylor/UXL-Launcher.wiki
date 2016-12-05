@@ -25,6 +25,7 @@ To run UXL Launcher, your computer requires the following:
 <br>
 ## System Requirements to build UXL Launcher from source
 
-To build UXL Launcher from source code, your computer requires the following:
+In addition to the requirements for simply running UXL Launcher, your computer requires the following software to build it from source code:
 
-- 
+- [Microsoft Build Tools 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
+- [Windows PowerShell 5.0](https://www.microsoft.com/en-us/download/details.aspx?id=50395)
