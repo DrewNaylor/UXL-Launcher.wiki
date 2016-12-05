@@ -36,7 +36,7 @@ If you would like to automatically build UXL Launcher from source, you can use m
 
 If you don't want to use a script to build UXL Launcher, here's how to do it manually:
 
-1. First, open Explorer and navigate to <code>C:\Windows\Microsoft.NET\Framework\v4.0.30319</code> or <code>C:\Windows\Microsoft.NET\Framework64\v4.0.30319</code> on a 64-bit installation of Windows.
+1. First, clone the Git repository by running: <code>git clone https://github.com/DrewNaylor/UXL-Launcher.git</code> or [download the Zip file for the master branch](https://github.com/DrewNaylor/UXL-Launcher/archive/master.zip).
 
 2. Next, open your command prompt and drag the <code>MSBuild.exe</code> file into the prompt. You can also create a shortcut to <code>MSBuild.exe</code> and place it on your desktop for easy access.
 
