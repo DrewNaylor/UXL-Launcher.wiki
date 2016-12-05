@@ -7,7 +7,8 @@ To run UXL Launcher, your computer requires the following:
 
   - Ignore the ad on that page, scroll down, and click the orange Download button. May take a while to download.
 
-- Windows versions: Windows 7 SP1, 8, 8.1, 10.
+- Windows versions: Windows 7 SP1, 8.1, 10.
+  - Windows 8.0 is untested although it might work.
 
 - Architectures: x86 (32-bit) and x64 (64-bit.)
 
