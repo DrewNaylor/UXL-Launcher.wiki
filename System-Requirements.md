@@ -34,13 +34,13 @@ In addition to the requirements for simply running UXL Launcher, your computer r
 
 If you would like to automatically build UXL Launcher from source, you can use my [UXL Autobuild Script](https://gist.github.com/DrewNaylor/22e3f1cded702fff494a46dabe643fde) (AKA UAS) Batch script to automatically download, build, and run the latest, bleeding-edge changes from the master branch. Do note, however, UAS isn't recommended for people who want stable software due to the fact that things may break at any time.
 
+***
+
 If you don't want to use a script to build UXL Launcher, here's how to do it manually:
 
-1. First, clone the Git repository by running: <code>git clone https://github.com/DrewNaylor/UXL-Launcher.git</code> or [download the Zip file for the master branch](https://github.com/DrewNaylor/UXL-Launcher/archive/master.zip).
+1. First, clone the Git repository by running: <code>git clone https://github.com/DrewNaylor/UXL-Launcher.git</code> or [download the Zip file for the master branch](https://github.com/DrewNaylor/UXL-Launcher/archive/master.zip) and remember where you saved your files.
 
-2. Next, open your command prompt and drag the <code>MSBuild.exe</code> file into the prompt. You can also create a shortcut to <code>MSBuild.exe</code> and place it on your desktop for easy access.
-
-3. Third, after dragging <code>MSBuild.exe</code> into the Command Prompt, navigate to where you placed the source code for this project and find the <code>VBProj</code> file. It should be under <code>MSOfficeAppLauncher64-master\MSOfficeAppLauncher\MSOfficeAppLauncher64.vbproj</code>. Note that the filename and location may differ slightly based on which "Edition" of the app launcher code you download.
+2. Next, open the command prompt, (<code>cmd.exe</code>) type <code>cd C:\Program Files (x86)\MSBuild\14.0\Bin\</code>
 
 4. Fourth, insert a space after the <code>MSBuild.exe</code> line inside your Command Prompt, then drag that <code>VBProj</code> file we found earlier into the Command Prompt.
 
