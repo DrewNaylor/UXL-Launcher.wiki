@@ -41,3 +41,9 @@ A: Nope. It's just that UXL Launcher focuses on launching Microsoft Office softw
 Q: Ok, I understand all these now. But what if I have a problem? How can I report bugs or request features?
 
 A: This project uses GitHub's issue tracker and as such requires all users to have a [free GitHub account](https://github.com/join) to submit issues. You can [visit this page](https://github.com/DrewNaylor/UXL-Launcher/issues/new) to submit an issue.
+<br>
+<br>
+<br>
+Q: I don't really care about source code; I just want the latest version of UXL Launcher.
+
+A: Here's a link to the [latest stable release](https://github.com/DrewNaylor/UXL-Launcher/releases/latest)!
