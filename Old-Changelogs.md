@@ -339,3 +339,92 @@ Removed:
 --  Removed scrollbars from the About window textboxes.
 
 --  Removed code dealing with changing the checkboxChangelog text depending on if the checkbox is checked or not.
+
+---
+
+## Drew's App Launcher version 2.8 Stable - 32-bit
+
+--
+Version 2.8 of my app launcher is finally here! Until version 3.0, this is the biggest update yet. I hope you all enjoy the new release! I certainly enjoyed making it. If you're still using version 2.6.1 or below, make sure you upgrade because I'm not going to announce new versions on my Weebly blogs after version 2.8.
+
+MD5 sum for "MSOfficeAppLauncher.exe" in the archive:  8F89A97E7E90D5B101382DDDC9384383
+
+You can use a tool [called MD5Check] (http://www.angusj.com/delphi/) to compare the hashes.
+
+Below this text is the changelog. It compares versions 2.7 and 2.8 Stable directly. Any changes made between previews will not be accounted for if they don't impact the final 2.8 release. If you want to review the changes directly, you can go here:  https://github.com/DrewNaylor/MSOfficeAppLauncherNext32/compare/v2.7...v2.8
+
+---
+
+Drew's App Launcher Version 2.8 Changelog:
+
+--
+
+Added:
+
+++  In the (deprecated) internal changelog pages, I have added text informing the users to navigate to my GitHub profile if they can't see anything in the iframe.
+
+++  Because the "Version History" textbox will be removed in 3.0, I have changed the text in the "Version History" textbox to inform the users of the wiki page with the old changelogs. I have also given the users a button they can click to navigate straight there.
+
+++  I added a link to the GitHub repository in the About tab.
+
+++  In the code, I added a space between the single-quote and the comment.
+
+++  When the user clicks the "Clear Textbox" button in the Options window, the textbox is now set to be focused after clearing the textbox.
+
+++  In the README.md file on GitHub, I've added a list of my minimum recommended specifications for running the software as well as a section guiding the users on how to compile it themselves.
+
+--
+
+Modified or Changed:
+
+//  Instead of typing in the build date every time I make a release, the build date is now computed when the project is compiled. Due to this, Windows PowerShell is now a requirement for building this software.
+
+//  I have updated my "Drew's Modification Exception" to make more sense and remove sections that are covered by the GPL v3+.
+
+//  Copyright years have been updated from 2013-2015 to 2013-2016.
+
+//  I have changed the support URL from my drews-apps.weebly.com website to the GitHub Issues page in this repository.
+
+//  The statusbar text has been changed due to another change below.
+
+//  Both the 32-bit and the 64-bit editions look almost identical visually apart from some text.
+
+//  The text in the About and Notes textboxes are now rendered differently. Instead of typing in what I want to show up in the Designer, now the textboxes are programmatically filled with AppendText and Textbox1.Text code. This is to avoid the text getting jumbled up when building the project.
+
+//  Instead of using Shell to launch the Office applications, it now uses Process.Start which allows the software to appear on top of other windows instead of having to click on the taskbar button to bring them up. Note that if you use the dummyOffice suite and you're on Windows 8+ you'll have to right-click on every dummyOffice file and go into Properties and check the box that says to unblock the file and hit OK. That will have to be done on every file individually.
+
+//  Some text in the Notes textbox on the About tab has been updated to reflect other changes.
+
+//  The changelogDisplayMode option has been renamed to deprecatedChangelogDisplayMode because I'm not going to support the internal changelog pages in version 3.0 or higher. It also works in reverse from what it used to be. Instead of the default having the checkbox checked, it's now unchecked. Also, the text in the Options window describing the option has been replaced with red text telling the user that the option will be removed in version 3.0.
+
+//  Updated nearly everything in the "Where is Microsoft Office located?" groupbox to be more friendly.
+
+//  Options window: If the user types in unacceptable characters into the textbox for drive location, the messagebox now mentions the "Clear Textbox" button.
+
+//  I changed the text of the "More Applications..." link to "Drew's GitHub Profile..." Now it takes the user to my GitHub profile instead of my drews-apps.weebly.com website. I also changed the text of the "Main Website..." link to "Drew's Main Website."
+
+//  Changed some important fields in the AssmeblyInfo.vb file.
+
+//  Updated an overlooked piece of boilerplate text in the OptionsWindow.vb file in the 32-bit version.
+
+//  Updated the file "where-to-find-internalpgs.txt" so that it now tells the user about the recent changes with the changelogDisplayMode setting (now known as deprecatedChangelogDisplayMode).
+
+//  In the README.md file on GitHub, I put step numbers in the "How to get Up and Running with the Files in this Repo" section instead of just bullet points.
+
+//  Added an ellipses to the "General Options" button because Microsoft says that's good UI design.
+
+--
+
+Removed:
+
+--  Removed a useless TableLayoutPanel from the 32-bit edition.
+
+--  Removed scrollbars from the About window textboxes.
+
+--  Removed code dealing with changing the checkboxChangelog text depending on if the checkbox is checked or not.
+
+--  I have disabled the Visual Studio hosting process for debugging because it was complaining about not having permission to delete the EXE files in the bin folder. As a result, I have also disabled the ClickOnce security settings.
+
+--  Removed another instance of "System.Diagnostics," this time in the 'WaitForRSSChangelog.vb" file.
+
+--  Deleted an extra Solution file from the 32-bit edition that wasn't really doing anything.
