@@ -109,3 +109,12 @@ Update 2 added some new features.
 Update 3 changed some text in the About page.
 Update 3 also added this column.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+---
+
+# Below are the changelogs from the Releases page.
+
+--
+
+## Drew's App Launcher version 2.6.1 32-bit:
+
