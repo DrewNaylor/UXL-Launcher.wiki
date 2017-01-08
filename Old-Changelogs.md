@@ -118,3 +118,16 @@ Update 3 also added this column.
 
 ## Drew's App Launcher version 2.6.1 32-bit:
 
+This is the first version to:
+
+- Be licensed under the Gnu GPL v3+ and Drew's Modification Exception, officially.
+- Return to the "X.Y.Z" version numbering after I started the "X.Y. Update Z" system.
+- Released after being uploaded to GitHub.
+- Released as a public release. 
+
+I recommend that you read the old changelogs in the Wiki.
+Be sure to read the Readme file in the archive, too.
+
+--
+
+## Drew's App Launcher version 2.7 32-bit:
