@@ -1,4 +1,4 @@
-These changelogs are from older versions of Drew's App Launcher before it was called UXL Launcher. I copied them from the Drew's App Launcher wiki for the most part.
+These changelogs are from older versions of Drew's App Launcher before it was called UXL Launcher. I copied them from the Drew's App Launcher wiki for the most part. Because the 64-bit changelogs are so similar to the 32-bit version, I'm not going to copy them over, but [you can check them out](https://github.com/DrewNaylor/MSOfficeAppLauncherNext64/releases) if you like.
 
 ## This area contains the old changelogs from the 32-bit version of my app launcher.
 All text is the same as the original text except for some formatting and fixing stuff Markdown doesn't like.
@@ -71,7 +71,7 @@ Update 3 also added this column.
 
 ---
 
-## This page contains an old changelog from the 64-bit version of my app launcher.
+## This area contains an old changelog from the 64-bit version of my app launcher.
 All text is the same as the original text except for some formatting and fixing stuff Markdown doesn't like.
 
 ### 64-Bit Version History Column (the column which is deprecated on the About tab.)
