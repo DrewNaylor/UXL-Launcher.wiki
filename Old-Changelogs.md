@@ -37,7 +37,7 @@ V. 1.1.0.1: First version of this program that happened to be 32-bit.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-**
+--
 
 ### 32-Bit Version History Column (the column which is deprecated on the About tab.)
 
