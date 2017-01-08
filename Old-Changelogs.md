@@ -1,0 +1,70 @@
+These changelogs are from older versions of Drew's App Launcher before it was called UXL Launcher.
+
+## This area contains the old changelogs from the 32-bit version of my app launcher.
+All text is the same as the original text except for some formatting and fixing stuff Markdown doesn't like.
+
+### 32-Bit Version History Window (before I used an HTML RSS feed.)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+32-Bit Edition:
+
+
+
+VERSION 2.5
+
+
+V. 2.5 Update 0: Added seperate "Version History" windows for both
+	32-bit and 64-bit editions for times that updates cover only
+	one edition.
+
+____________
+
+VERSION 2.4
+
+
+V. 2.4 Update 3.1: Minor bug fixes. Added the "Version History" 
+	pane for 32-bit.
+
+V. 2.4 Update 2:   Added a few new features (not sure if it was both editions 
+	or what.)
+
+__________________
+
+EARLY VERSIONS
+
+
+V. 1.1.0.1: First version of this program that happened to be 32-bit.
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+***
+
+### 32-Bit Version History Column (the column which is deprecated on the About tab.)
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+What's New
+
+
+Version 2.5
+----------------------------------------
+Update 0: Getting ready to add some
+	"secret" features
+
+Version 2.4
+----------------------------------------
+
+32-Bit and 64-Bit Editions:
+===============
+
+Update 3.1 Minor bug fixes.
+
+Update 3 changed the shortcut on my About page to work.
+
+Update 2 added some new features.
+
+64-Bit Edition:
+===============
+
+Update 3 changed some text in the About page.
+Update 3 also added this column.
+~~~~~~~~~~~~~~~~~~~~~~~~~~
