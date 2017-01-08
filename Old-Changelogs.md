@@ -1,4 +1,4 @@
-These changelogs are from older versions of Drew's App Launcher before it was called UXL Launcher.
+These changelogs are from older versions of Drew's App Launcher before it was called UXL Launcher. I copied them from the Drew's App Launcher wiki for the most part.
 
 ## This area contains the old changelogs from the 32-bit version of my app launcher.
 All text is the same as the original text except for some formatting and fixing stuff Markdown doesn't like.
