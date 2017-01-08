@@ -114,7 +114,7 @@ Update 3 also added this column.
 
 # Below are the changelogs from the Releases page.
 
---
+---
 
 ## Drew's App Launcher version 2.6.1 32-bit:
 
@@ -128,7 +128,7 @@ This is the first version to:
 I recommend that you read the old changelogs in the Wiki.
 Be sure to read the Readme file in the archive, too.
 
---
+---
 
 ## Drew's App Launcher version 2.7 32-bit:
 
@@ -210,7 +210,7 @@ version 3.0. If you would like to read the old changelogs for this application, 
 at <wiki address.>" If you look at that textbox in the application, you'll already notice that I don't
 care about it at all, especially the formatting.
 
---
+---
 
 ## Drew's App Launcher 2.8 (Snapshot Preview 1) 32-bit:
 
@@ -258,8 +258,84 @@ Removed:
 
 -- Deleted an extra Solution file that wasn't really doing anything.
 
---
+---
 
 ## Internal Changelog Pages (internalpgs-2):
 
 I made this release so that people could know to visit my GitHub profile just in case bloople.net ever goes down. Download the file titled "internal-changelog-pages.zip" below this text. After the 1.5 KB download is finished, extract the archive and follow the instructions in the included text file titled "where-to-find-internalpgs.txt." Note that this release does not contain a newer version of my app launcher although you can download the current source on Master below and build it yourself if you like. It's not stable yet, though.
+
+---
+
+## Drew's App Launcher version 2.8 (Release Preview 1) 32-bit:
+
+For now, I'm not going to release a binary of 2.8 Release Preview 1. For those who were hoping for Snapshot Preview 2, this is just a renamed SP2. I just wasn't able to drop everything to make a preview release. Also, I'm not going to make a changelog for a few days. For now, you can go here to see the changes from SP1 to RP1: https://github.com/DrewNaylor/MSOfficeAppLauncherNext32/compare/v2.8-pre1...v2.8-pre2
+There are a lot of merge commits in that comparison as well as commits not directly relating to the application.
+Also note that this is the Release Candidate for version 2.8 but I forgot the proper term.
+
+Update August 4, 2016: I've made the changelog. Here it is! There's also a Zip file with the binary at the bottom of this changelog as well.
+
+This is the MD5 checksum of "MSOfficeAppLauncher.exe" in the Zip file:  BF0DF7FC01FA9E4790FA5EE0E7303418
+
+You can use a tool [called MD5Check] (http://www.angusj.com/delphi/) to compare the hashes.
+
+---
+
+Drew's App Launcher version 2.8 Release Preview 1 changes since version 2.8 Snapshot Preview 1:
+
+Added:
+
+++  About tab: Added a link to this GitHub repo.
+
+++  In the code, added a space to separate the single quote from the actual comment.
+
+++  About tab: Added a button to take people to the wiki so that they can read the old changelogs since I'm removing the "Version History" textbox in 3.0.
+
+++  Internal changelog pages: Added instructions telling people to visit my GitHub profile if they can't see the iframe.
+
+++  README.md on GitHub: Added a section telling the user what the minimum recommended specifications are for running the software.
+
+++  README.md on GitHub: Added manual compilation instructions for building from source.
+
+++  About tab: Added blank lines between the text in the Notes box.
+
+--
+
+Modified or Changed:
+
+//  When the project is built, there's a pre-build event which tells Windows PowerShell to put the current date and time in UTC into a file called "BuildDate.txt" in the Resources folder. On the About tab, the build date is now this text instead of being hard-coded by myself or other people. BuildDate.txt is also in the gitignore file.
+
+//  The statusbar text has been changed due to another change below.
+
+//  Both the 32-bit and the 64-bit editions now look visually identical apart from some text.
+
+//  Replaced the text in the "Version History" column with instructions telling users to go to the wiki to read the old changelogs.
+
+//  The text in the About and Notes textboxes are now rendered differently. Instead of typing in what I want to show up in the Designer, now the textboxes are programmatically filled with AppendText and Textbox1.Text code. This is to avoid the text getting jumbled up when building the project.
+
+//  The text in the "Version History" textbox has been modified to be more clear.
+
+//  Instead of using Shell to launch the Office applications, it now uses Process.Start which allows the software to appear on top of other windows instead of having to click on the taskbar button to bring them up. Note that if you use the dummyOffice suite and you're on Windows 8+ you'll have to right-click on every dummyOffice file and go into Properties and check the box that says to unblock the file and hit OK. That will have to be done on every file individually.
+
+//  The changelogDisplayMode option has been renamed to deprecatedChangelogDisplayMode because I'm not going to support the internal changelog pages in version 3.0 or higher. It also works in reverse from what it used to be. Instead of the default having the checkbox checked, it's now unchecked. Also, the text in the Options window describing the option has been replaced with red text telling the user that the option will be removed in version 3.0. 
+
+//  Updated nearly everything in the "Where is Microsoft Office located?" groupbox to be more friendly.
+
+//  Changed important text in the AssmblyInfo.vb file.
+
+//  Updated an overlooked piece of boilerplate text in the OptionsWindow.vb file in the 32-bit version.
+
+//  Changed some text in the messagebox that pops up when the user types in illegal characters into the officeDriveLocation textbox in the Options window.
+
+//  In the README.md file on GitHub, I put step numbers in the "How to get Up and Running with the Files in this Repo" section instead of just bullet points.
+
+//  Updated the file "where-to-find-internalpgs.txt" so that it now tells the user about the recent changes with the changelogDisplayMode setting.
+
+--
+
+Removed:
+
+--  Removed a useless TableLayoutPanel from the 32-bit version.
+
+--  Removed scrollbars from the About window textboxes.
+
+--  Removed code dealing with changing the checkboxChangelog text depending on if the checkbox is checked or not.
