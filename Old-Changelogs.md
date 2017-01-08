@@ -209,3 +209,51 @@ version 2.9 the textbox should state something along the lines of "This textbox 
 version 3.0. If you would like to read the old changelogs for this application, please visit the Wiki
 at <wiki address.>" If you look at that textbox in the application, you'll already notice that I don't
 care about it at all, especially the formatting.
+
+--
+
+## Drew's App Launcher 2.8 (Snapshot Preview 1) 32-bit:
+
+Quick note about the "Snapshot Previews;" they're prerelease versions of a future version of the software and don't represent the final release at all. They may be buggy or not have features that you expected would be in the final version. But that's OK if you just want to check out a binary release of where the code currently is instead of building it yourself!
+
+Now that I got that out of the way, today (Saturday, May 21, 2016) I'm releasing a Snapshot Preview of version 2.8 of my app launcher! At the bottom of this page you will find Zip/Tar.Gz files with the source code as well as a Zip file (MSOAppLauncher32-Ver2.8-Preview1.zip) with the binary files precompiled! I recommend that you read the README file included in the archive for information on running the app launcher. Note that the source is available in the archive with the binaries.
+
+Here's the changelog!
+
+---
+
+Added:
+
+++ Options window: When the user clicks the "Clear" button to clear the textbox for typing in the drive location for Microsoft Office, the textbox is now selected automatically after it's cleared. Typing in a capital letter is still required.
+
+--
+
+Modified or Changed:
+
+// Changed the License file a bit to make it look less confusing. I didn't touch the GPL at all; I only modified my Modification Exception and the text at the top of the document.
+
+// The LICENSE file has been renamed to LICENSE.txt in the archive with the binaries so that people can read it easier on Windows-based devices.
+
+// Updated copyright years from 2013-2015 to 2013-2016.
+
+// Options window: If the user types in unacceptable characters into the textbox for drive location, the messagebox now mentions the "Clear" button.
+
+// I changed the text of the "More Applications..." link to "Drew's GitHub Profile..." Now it takes the user to my GitHub profile instead of my drews-apps.weebly.com website. I also changed the text of the "Main Website..." link to "Drew's Main Website."
+
+// I changed the support URL to the Issues page in this GitHub repo instead of my drews-apps.weebly.com website.
+
+// I changed the size of some of the groupboxes and textboxes in the About tab.
+
+// Changed the "Next" text in the titlebar to "Snapshot Preview." Also changed the sentence in the "Notes" groupbox that talks about the "Next" text in the titlebar to one that informs the user that the software they're currently using is prerelease.
+
+// The "Version History" buttons on the About tab now take the user to my GitHub Releases feed instead of the drews-apps.weebly.com feed.
+
+--
+
+Removed:
+
+-- I have disabled the Visual Studio hosting process for debugging because it was complaining about not having permission to delete the EXE files in the bin folder. As a result, I have also disabled the ClickOnce security settings.
+
+-- Removed another instance of "System.Diagnostics," this time in the 'WaitForRSSChangelog.vb" file.
+
+-- Deleted an extra Solution file that wasn't really doing anything.
