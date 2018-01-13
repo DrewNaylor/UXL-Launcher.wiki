@@ -1,7 +1,7 @@
 These changelogs are from older versions of Drew's App Launcher before it was called UXL Launcher. I copied them from the Drew's App Launcher wiki for the most part. Because the 64-bit changelogs are so similar to the 32-bit version, I'm not going to copy them over, but [you can check them out](https://github.com/DrewNaylor/MSOfficeAppLauncherNext64/releases) if you like.
 
 ## This area contains the old changelogs from the 32-bit version of my app launcher.
-All text is the same as the original text except for some formatting and fixing stuff Markdown doesn't like.
+All text is the same as the original text except for some formatting and fixing stuff Markdown doesn't like. Also, this list goes from old to new.
 
 ### 32-Bit Version History Window (before I used an HTML RSS feed.)
 
@@ -37,7 +37,7 @@ V. 1.1.0.1: First version of this program that happened to be 32-bit.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
---
+---
 
 ### 32-Bit Version History Column (the column which is deprecated on the About tab.)
 
