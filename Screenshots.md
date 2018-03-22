@@ -24,3 +24,16 @@ Please be aware that anything in these screenshots may be changed or removed at 
 
 <br>
 <br>
+
+## Options Window
+
+![](https://github.com/DrewNaylor/UXL-Launcher/blob/master/docs/images/options-window-general-tab_from-3.0_screenshot.PNG?raw=true)
+<br>
+^ General tab of the Options window (`Tools>Options...`)
+
+![](https://github.com/DrewNaylor/UXL-Launcher/blob/master/docs/images/options-window-advanced-tab_from-3.0_screenshot.PNG?raw=true)
+<br>
+^ Advanced tab of the Options window (`Tools>Options...`)
+
+<br>
+<br>
