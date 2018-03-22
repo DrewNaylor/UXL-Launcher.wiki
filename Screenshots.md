@@ -74,3 +74,10 @@ Please be aware that anything in these screenshots may be changed or removed at 
 
 <br>
 <br>
+
+![](https://github.com/DrewNaylor/UXL-Launcher/blob/master/docs/images/about-window-acknowledgements-tab-second-half_from-3.0_screenshot.PNG?raw=true)
+<br>
+^ More acknowledgements (`Help>Acknowledgements`)
+
+<br>
+<br>
