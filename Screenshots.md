@@ -37,3 +37,10 @@ Please be aware that anything in these screenshots may be changed or removed at 
 
 <br>
 <br>
+
+![](https://github.com/DrewNaylor/UXL-Launcher/blob/master/docs/images/office-versions-dropdown_from-3.0_screenshot.png?raw=true)
+<br>
+^ Office version selector dropdown box choices
+
+<br>
+<br>
