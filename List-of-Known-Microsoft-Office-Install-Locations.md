@@ -1,4 +1,5 @@
-This table is a list of locations that Microsoft Office is known to install to. It's organized by Office version, whether the Windows install is 32-bit or 64-bit, the installation method (Click-to-Run or MSI), and the resulting location.
+This table is a list of locations that Microsoft Office is known to install to. It's organized by Office version, whether the Windows install is 32-bit or 64-bit, whether Office itself is 32-bit or 64-bit, the installation method (Click-to-Run or MSI), and the resulting location. Drive C is the drive letter that is assumed for all locations listed below. Microsoft Office is copyright and trademark Microsoft Corporation in the United States and/or other countries. Microsoft reserves all rights for Microsoft Office.
 
-| Office Version | Windows Installation Type (32-bit or 64-bit) | Office Installation Method (C2R or MSI) | Resulting Location |
-|----------------|----------------------------------------------|----------------------------|--------------------|
+| Office Version | Windows Installation Type (32-bit or 64-bit) | Is Office 32-bit or 64-bit? | Office Installation Method (C2R or MSI) | Resulting Location |
+|----------------|----------------------------------------------|-----------------------------|----------------------------|--------------------|
+| Office 2010 Professional Plus | 64-bit | 32-bit | Installed via MSI | "C:\Program Files (x86)\Microsoft Office\Office14" |
