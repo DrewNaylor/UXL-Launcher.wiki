@@ -10,3 +10,8 @@ If there are other locations not listed below, please [create an issue](https://
 | Office Professional Plus 2013 | 64-bit | 32-bit | MSI | "C:\Program Files (x86)\Microsoft Office\Office15" |
 | Office 2016 via Office 365 Home | 64-bit | 32-bit | Office 365 (C2R) | "C:\Program Files (x86)\Microsoft Office\root\Office16" |
 | Office 2016 via Access Runtime 2016 and Visio Viewer version 16 (Office 2016?) | 64-bit | 32-bit | MSI | "C:\Program Files (x86)\Microsoft Office\Office16" |
+
+<br>
+<br>
+
+\* Location not verified by Drew Naylor.
