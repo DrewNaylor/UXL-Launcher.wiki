@@ -14,4 +14,4 @@ If there are other locations not listed below, please [create an issue](https://
 <br>
 <br>
 
-\* Location not verified by Drew Naylor.
+\* Location not yet verified by Drew Naylor.
