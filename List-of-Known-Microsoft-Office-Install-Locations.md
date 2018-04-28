@@ -3,6 +3,7 @@ This table is a list of locations that Microsoft Office is known to install to, 
 | Office Version | Windows Installation Type (32-bit or 64-bit) | Is Office 32-bit or 64-bit? | Office Installation Method (C2R or MSI) | Resulting Location |
 |----------------|----------------------------------------------|-----------------------------|----------------------------|--------------------|
 | Office Professional Plus 2010 | 64-bit | 32-bit | MSI | "C:\Program Files (x86)\Microsoft Office\Office14" |
+| Office Professional Plus 2010 | 32-bit | 32-bit | MSI | "C:\Program Files\Microsoft Office\Office14" |
 | Office 2013 via Office 365 Home | 64-bit | 32-bit | Office 365 (C2R) | "C:\Program Files\Microsoft Office 15\root\office15" |
 | Office Professional Plus 2013 | 64-bit | 32-bit | MSI | "C:\Program Files (x86)\Microsoft Office\Office15" |
 | Office 2016 via Office 365 Home | 64-bit | 32-bit | Office 365 (C2R) | "C:\Program Files (x86)\Microsoft Office\root\Office16" |
