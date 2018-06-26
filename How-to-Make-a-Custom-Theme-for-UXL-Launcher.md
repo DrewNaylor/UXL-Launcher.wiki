@@ -1,5 +1,5 @@
 Please note that this page isn't ready yet and it was created just to have a link in the Version 3.1 Release Candidate 1 changelog ready for people to click on for when it is ready.
 
-This page will include info on turning on debug labels (to have an easy way to preview the theme file as it's saved), configuring the custom theme file to use to be the one the theme designer wants, what must be included in a custom theme, and things that can be changed with a custom theme.
+This page will include info on turning on debug labels (to have an easy way to preview the theme file as it's saved), configuring the custom theme file to use to be the one the theme designer wants, what must be included in a custom theme, things that can be changed with a custom theme, and information on how the `UseThemeEngineVersion` XML element works in the theme engine itself.
 
 UXL Launcher Theme Engine is currently at version 1.01.
