@@ -4,6 +4,8 @@ This page will include info on turning on debug labels (to have an easy way to p
 
 UXL Launcher Theme Engine is currently at version 1.01.
 
+## Making a custom theme
+
 At a minimum, all UXL Launcher themes must have at least the opening and closing root XML elements (tags) as shown below:
 
 ```xml
