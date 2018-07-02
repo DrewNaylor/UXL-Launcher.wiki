@@ -5,5 +5,5 @@ Currently, there's nothing here because it needs to be added to the page. It'll 
 
 | Theme name | Description | Version | Author | Theme Engine version compatibility | Link |
 |------------|-------------|---------|--------|------------------------------------|------|
-| Office Professional Plus 2010 | 64-bit | 32-bit | MSI | "C:\Program Files (x86)\Microsoft Office\Office14" |
+| Default Theme | Default is the theme UXL Launcher ships with. | v1.0 | Drew Naylor | 1.01 | github.com/DrewNaylor/UXL-Launcher
 | Office Professional Plus 2010 | 32-bit | 32-bit | MSI | "C:\Program Files\Microsoft Office\Office14" |
