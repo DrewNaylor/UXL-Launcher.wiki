@@ -1,9 +1,10 @@
 This is a list of built-in themes available in UXL Launcher.
-The theme list and theme details may vary per version of UXL Launcher.
+The theme list and theme details may vary by version of UXL Launcher and the information provided here is taken from the [most recent official stable release](https://github.com/DrewNaylor/UXL-Launcher/releases/latest).
+
 The version of the theme engine each theme file works with is presented in the "Version" column as follows: 
 `v1.0 (TE 1.01)`. The first number is the file's version number and the `TE` number that follows it is the version of the theme engine that it works with. Themes missing a number are automatically assumed to be compatible with version 1.01.
 
-Currently, there's nothing here because it needs to be added to the page. It'll be here soon.
+In addition to the themes listed here, custom themes are supported. Simply choose the `(Custom)` entry in the `Theme list` dropdown box under `Tools>Options...>Personalization tab`, then either use the `Browse...` button to select a custom theme file or paste the exact file location of the custom theme file into the available textbox, then hit `Save`.
 
 | Theme name | Description | Version | Author | Link |
 |------------|-------------|---------|--------|------|
