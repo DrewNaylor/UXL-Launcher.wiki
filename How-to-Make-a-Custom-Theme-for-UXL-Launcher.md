@@ -4,9 +4,9 @@ This page will include info on turning on debug labels (to have an easy way to p
 
 UXL Launcher Theme Engine is currently at version 1.01.
 
-## Supported file formats
+## Supported file extensions
 
-Although the primary file format for UXL Launcher themes is XML, regular text files are also officially supported. Other file extensions, such as JS (JavaScript) or TXT (text document) may work, though it's not recommended.
+Although the primary file extension for UXL Launcher themes is XML, regular text files are also officially supported. Other file extensions, such as JS (JavaScript) or VB (Visual Basic) may work, though it's not recommended.
 
 ## Making a custom theme
 
