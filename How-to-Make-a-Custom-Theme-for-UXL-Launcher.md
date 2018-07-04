@@ -107,7 +107,7 @@ Now we'll get started on the actual colors!
 
 #### Buttons
 
-The first theme color in the example theme file is for buttons. An example of a button with white text (ForeColor) and maroon (similar to red) background color (BackColor) is available below. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above. These buttons are just the standard buttons.
+The first theme color in the example theme file is for buttons. An example of a button with white text (ForeColor) and maroon (similar to red) background color (BackColor) is available below. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above, between the `<Theme_Colors>` beginning and ending tag. These buttons are just the standard buttons.
 
 ```xml
       <Button>
