@@ -63,10 +63,13 @@ Most theme designers will want some identifying information for their custom the
 
 ```xml
 <UXL_Launcher_Theme>
-  <Title>(theme title)</Title>
-  <Description>(theme description. you may want to say if you don't want your theme to be distributed or modified without your permission since there's no category for that in the theme engine yet. this would also work for a license area, too, though it's recommended to provide a link to the license as well if it makes sense.)</Description>
+  <Title>(theme title; will be displayed in the Options window theme info textbox)</Title>
+  <Description>(theme description. you may want to say if you don't want your theme to be distributed or
+modified without your permission since there's no category for that in the theme engine yet. this would
+also work for a license area, too, though it's recommended to provide a link to the license as well
+if it makes sense.)</Description>
   <Version>(theme version; can be a string/doesn't have to be just a number)</Version>
-  <Author>(theme author)</Author>
+  <Author>(theme author; usually your name)</Author>
 
   <!-- "UseThemeEngineVersion" is used to specify the version of the
   UXL Launcher Theme Engine to use in case there are changes in newer
