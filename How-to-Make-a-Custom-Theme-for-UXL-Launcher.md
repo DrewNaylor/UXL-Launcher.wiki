@@ -12,6 +12,12 @@ Although the primary file extension for UXL Launcher themes is XML, regular text
 
 Once you've created a file to use as your custom theme (preferably with [one of the supported file extensions](#supported-file-extensions)), you'll need to configure UXL Launcher to use it. Here are the steps for doing this.
 
+1. Start UXL Launcher.
+2. Open the `Options` window from `Tools>Options...`.
+3. Go to the `Personalization` tab.
+4. If it's not already enabled, click the checkbox next to `Enable UXL Launcher Theme Engine (requires application restart)`, save your settings, and restart UXL Launcher. Afterward, go to step 2. Otherwise, continue to step 5.
+5. Choose `(Custom)` from the theme list dropdown box.
+
 ## Previewing your custom theme
 
 If you would like to preview your custom theme as you save it and click a button to update to the latest changes in your theme file, here are the steps needed.
