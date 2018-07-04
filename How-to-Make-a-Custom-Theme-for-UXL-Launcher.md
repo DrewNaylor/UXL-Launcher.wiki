@@ -50,3 +50,23 @@ At a minimum, all UXL Launcher themes must have at least the opening and closing
 
 </UXL_Launcher_Theme>
 ```
+
+If you want to, you can copy the code above into your custom theme file to make things easier.
+
+Most theme designers will want some identifying information for their custom themes, so you can use the template below to help you with this:
+
+```xml
+<UXL_Launcher_Theme>
+  <Title>(theme title)</Title>
+  <Description>(theme description)</Description>
+  <Version>(theme version; can be a string/doesn't have to be just a number)</Version>
+  <Author>(theme author)</Author>
+
+  <!-- "UseThemeEngineVersion" is used to specify the version of the
+  UXL Launcher Theme Engine to use in case there are changes in newer
+  versions of the theme engine that designers or developers don't want
+  to use. Version 1.01 is the oldest version number available and anything
+  smaller than that will automatically be set to 1.01 at runtime. -->
+  <UseThemeEngineVersion>1.01</UseThemeEngineVersion>
+</UXL_Launcher_Theme>
+```
