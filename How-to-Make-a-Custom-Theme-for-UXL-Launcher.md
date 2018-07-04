@@ -17,6 +17,10 @@ Once you've created a file to use as your custom theme (preferably with [one of 
 3. Go to the `Personalization` tab.
 4. If it's not already enabled, click the checkbox next to `Enable UXL Launcher Theme Engine (requires application restart)`, save your settings, and restart UXL Launcher. Afterward, go to step 2. Otherwise, continue to step 5.
 5. Choose `(Custom)` from the theme list dropdown box.
+6. Either paste the exact location (including the drive letter and all folders) into the custom theme path textbox below the theme list or click the `Browse...` button next to the textbox and browse to your custom theme file. Double-click on it to choose it.
+7. Click the `Save` button to save your settings.
+
+Next, you can [preview your custom theme](#previewing-your-custom-theme).
 
 ## Previewing your custom theme
 
