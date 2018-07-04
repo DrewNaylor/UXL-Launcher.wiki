@@ -4,7 +4,7 @@ This page will include info on turning on debug labels (to have an easy way to p
 
 UXL Launcher Theme Engine is currently at version 1.01.
 
-If you just want to jump right in and figure everything out yourself and want to modify a basic, pre-existing theme, you can [use the Default theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/DefaultTheme_XML.xml). If however, you want to use a theme with flat buttons, you can [use the Maudern theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/MaudernTheme_XML.xml). Otherwise, you can read on to find out how to make your own theme, or [skip ahead to the part where it's described](#making-a-custom-theme).
+If you just want to jump right in and figure everything out yourself and want to modify a basic, pre-existing theme, you can [use the Default theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/DefaultTheme_XML.xml). If, however, you want to use a theme with flat buttons, you can [use the Maudern theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/MaudernTheme_XML.xml). Otherwise, you can read on to find out how to make your own theme, or [skip ahead to the part where it's described](#making-a-custom-theme).
 
 ## Supported file extensions
 
