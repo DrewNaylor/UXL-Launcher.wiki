@@ -12,7 +12,7 @@ Although the primary file extension for UXL Launcher themes is XML, regular text
 
 If you would like to preview your custom theme as you save it and click a button to update to the latest changes in your theme file, here are the steps needed:
 
-1. Create a copy of `UXL-Launcher.exe.config` next to the main EXE file (`UXL-Launcher.exe`).
+1. Create a copy of `UXL-Launcher.exe.config` next to the main EXE file (`UXL-Launcher.exe`). This can be used as a backup in case anything goes wrong during this process.
 2. Open the config file (`UXL-Launcher.exe.config`) in your favorite text editor, such as [Notepad++](https://notepad-plus-plus.org/).
 3. Find the XML element/tag under `userSettings` for `debugmodeShowLabels`.
 4. Change the `value` property of this setting from `False` to `True`.
