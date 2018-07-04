@@ -10,7 +10,9 @@ Although the primary file extension for UXL Launcher themes is XML, regular text
 
 ## Previewing your custom theme
 
-If you would like to preview your custom theme as you save it and click a button to update to the latest changes in your theme file, here are the steps needed:
+If you would like to preview your custom theme as you save it and click a button to update to the latest changes in your theme file, here are the steps needed.
+
+
 
 1. Create a copy of `UXL-Launcher.exe.config` next to the main EXE file (`UXL-Launcher.exe`). This can be used as a backup in case anything goes wrong during this process.
 2. Open the config file (`UXL-Launcher.exe.config`) in your favorite text editor, such as [Notepad++](https://notepad-plus-plus.org/).
@@ -21,6 +23,8 @@ If you would like to preview your custom theme as you save it and click a button
 7. Restart UXL Launcher.
 
 Once the app is restarted, you can use the `Apply Chosen Theme` button in the bottom-left corner of the main window to re-apply your custom theme file after making changes and saving it. Currently, themes are not re-applied when their file is updated, so clicking the button is required.
+
+The first set of steps also enable some debug labels in the bottom-middle that show theme details such as title, description, author, version, and the version of the theme engine the theme is compatible with. Any of these labels can be double-clicked to copy their text and you can paste them into the textbox on the bottom-right that shows the full path used for launching apps if you want to quickly read them without using Notepad. Please note, however, that once you do anything that updates the debug labels (such as saving settings in the Options window, reverting to default theme under `View`, enabling or disabling `Always On Top`, and clicking either of the `Apply Chosen Theme` or `Apply Default Theme` buttons) will <b>reset the text in all the debug labels and the folder location textbox</b> so it's not recommended to place anything important into the folder location textbox.
 
 ## Making a custom theme
 
