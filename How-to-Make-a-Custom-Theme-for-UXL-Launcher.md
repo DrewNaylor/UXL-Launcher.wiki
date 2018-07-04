@@ -70,3 +70,5 @@ Most theme designers will want some identifying information for their custom the
   <UseThemeEngineVersion>1.01</UseThemeEngineVersion>
 </UXL_Launcher_Theme>
 ```
+
+If any of the theme info elements/tags are missing from the custom theme file, they'll simply be replaced with `(No [element/tag] provided)`, with the exception of the `<UseThemeEngineVersion>` element/tag. This tag is described above in the template. If the version number specified is less than `1.01`, then the theme engine will set it to `1.01`. In UXL Launcher 3.1 Release Candidate 1 (and probably Version 3.1 Stable since it's not that major of a bug, all things considered), there is a bug/known issue where numbers such as `1.01.1` will crash UXL Launcher with an exception of `System.InvalidCastException` because it's trying to convert the value from a string to a decimal type (decimal is the only way I could get the theme engine to have a number that I can do greater than/less than comparisons with). This bug will be fixed in version 3.2.
