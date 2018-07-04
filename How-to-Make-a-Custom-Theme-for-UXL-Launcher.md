@@ -24,7 +24,7 @@ Next, you can [preview your custom theme](#previewing-your-custom-theme).
 
 ## Previewing your custom theme
 
-If you would like to preview your custom theme as you save it and click a button to update to the latest changes in your theme file, here are the steps needed.
+If you would like to preview your custom theme as you save it and click a button to update to the latest changes in your theme file, you can follow the steps below. This isn't required, but it does make custom theme designing easier. You can [skip this part](#making-a-custom-theme) if you want to.
 
 1. Create a copy of `UXL-Launcher.exe.config` next to the main EXE file (`UXL-Launcher.exe`). This can be used as a backup in case anything goes wrong during this process.
 2. Open the config file (`UXL-Launcher.exe.config`) in your favorite text editor, such as [Notepad++](https://notepad-plus-plus.org/).
