@@ -6,7 +6,7 @@ UXL Launcher Theme Engine is currently at version 1.01.
 
 ## Supported file extensions
 
-Although the primary file extension for UXL Launcher themes is XML, regular text files (TXT) are also officially supported. As such, these are the two extensions available as filters in the `Browse for a custom theme` file open dialog box window. Other file extensions, such as JS (JavaScript) or VB (Visual Basic) may work, though it's not recommended.
+Although the primary file extension for UXL Launcher themes is XML, regular text files (TXT) are also officially supported. As such, these are the two extensions available as filters in the `Browse for a custom theme` file open dialog box window that shows up when clicking the `Browse...` button next to the custom theme path textbox. Other file extensions, such as JS (JavaScript) or VB (Visual Basic) may work, though it's not recommended.
 
 ## Configuring your custom theme to be used
 
