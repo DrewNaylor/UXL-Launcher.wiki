@@ -45,6 +45,8 @@ Please note, however, that once you do anything that updates the debug labels (s
 
 ## Making a custom theme
 
+### Minimum required elements/tags
+
 At a minimum, all UXL Launcher themes must have at least the opening and closing root XML elements (tags) as shown below:
 
 ```xml
@@ -55,12 +57,14 @@ At a minimum, all UXL Launcher themes must have at least the opening and closing
 
 If you want to, you can copy the code above into your custom theme file to make things easier.
 
+### Custom theme info
+
 Most theme designers will want some identifying information for their custom themes, so you can use the template below to help you with this:
 
 ```xml
 <UXL_Launcher_Theme>
   <Title>(theme title)</Title>
-  <Description>(theme description)</Description>
+  <Description>(theme description. you may want to say if you don't want your theme to be distributed or modified without your permission since there's no category for that in the theme engine yet. this would also work for a license area, too, though it's recommended to provide a link to the license as well if it makes sense.)</Description>
   <Version>(theme version; can be a string/doesn't have to be just a number)</Version>
   <Author>(theme author)</Author>
 
@@ -76,3 +80,7 @@ Most theme designers will want some identifying information for their custom the
 If any of the theme info elements/tags are missing from the custom theme file, they'll simply be replaced with `(No [element/tag] specified)`, with the exception of the `<UseThemeEngineVersion>` element/tag. This tag is described above in the template. If the version number specified is less than `1.01`, then the theme engine will set it to `1.01`.
 
 **Please note:** In UXL Launcher 3.1 Release Candidate 1 (and probably Version 3.1 Stable since it's not that major of a bug, all things considered) and UXL Launcher Theme Engine Version 1.01, [there is a bug/known issue where numbers such as `1.01.1` will crash UXL Launcher](https://github.com/DrewNaylor/UXL-Launcher/issues/126) with an exception of `System.InvalidCastException` because it's trying to convert the value from a string to a decimal type (decimal is the only way I could get the theme engine to have a number that I can do greater than/less than comparisons with). This bug will be fixed in UXL Launcher Version 3.2 and Theme Engine Version 1.02. Please note that this particular change won't be able to be avoided as it's not part of the code dealing with how colors are pulled from the theme file.
+
+### Custom theme colors
+
+Once you've filled out your theme info section,
