@@ -16,7 +16,9 @@ If you would like to preview your custom theme as you save it and click a button
 2. Open the config file (`UXL-Launcher.exe.config`) in your favorite text editor, such as [Notepad++](https://notepad-plus-plus.org/).
 3. Find the XML element/tag under `userSettings` for the `debugmodeShowLabels` setting. You may need to scroll down before it's visible.
 4. Change the `value` property of this setting from `False` to `True`.
-5. Restart UXL Launcher.
+5. If you also want to have theme engine output show up in the Visual Studio Immediate Window as well, change the `value` property of the `debugmodeShowThemeEngineOutput` setting from `False` to `True`. This output is rather verbose (lots of detail) and includes error messages that may be helpful in debugging your custom theme if you're having trouble with it.
+6. Save the config file (`UXL-Launcher.exe.config`).
+7. Restart UXL Launcher.
 
 Once the app is restarted, you can use the `Apply Chosen Theme` button in the bottom-left corner of the main window to re-apply your custom theme file after making changes and saving it. Currently, themes are not re-applied when their file is updated, so clicking the button is required.
 
