@@ -101,4 +101,18 @@ Once you've [filled out your theme info section](#custom-theme-info), you can ge
 </UXL_Launcher_Theme>
 ```
 
-All the theme colors go between the `<Theme_Colors>` opening and closing tags, and the `<theme_info_template_goes_here />` tag is where the theme info would go, but I removed it from this particular code block because it would take up too much space. The example theme will be available at the end of this wiki page, though.
+All the theme colors go between the `<Theme_Colors>` opening and closing tags, and the `<theme_info_template_goes_here />` tag is where the theme info would go, but I removed it from this particular code block because it would take up too much space. The example theme code and screenshot will be available at the end of this wiki page, though.
+
+Now we'll get started on the actual colors!
+
+#### Buttons
+
+The first theme color in the example theme file is for buttons. An example of a button with white text (ForeColor) and maroon (similar to red) background color (BackColor) is available below. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above. These buttons are just the standard buttons.
+
+```xml
+      <Button>
+        <BackColor>Maroon</BackColor>
+        <ForeColor>White</ForeColor>
+      </Button>
+```
+
