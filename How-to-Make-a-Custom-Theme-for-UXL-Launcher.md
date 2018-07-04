@@ -86,4 +86,19 @@ If any of the theme info elements/tags are missing from the custom theme file, t
 
 ### Custom theme colors
 
-Once you've filled out your theme info section,
+Once you've [filled out your theme info section](#custom-theme-info), you can get started on the custom theme colors. Re-using the template from above (but without the theme info template; that'll be left above to reduce clutter), here's what the theme colors part looks like:
+
+```xml
+<UXL_Launcher_Theme>
+
+	<theme_info_template_goes_here />
+  
+  <Theme_Colors>
+
+	  
+  </Theme_Colors>
+  
+</UXL_Launcher_Theme>
+```
+
+All the theme colors go between the `<Theme_Colors>` opening and closing tags, and the `<theme_info_template_goes_here />` tag is where the theme info would go, but I removed it from this particular code block because it would take up too much space. The example theme will be available at the end of this wiki page, though.
