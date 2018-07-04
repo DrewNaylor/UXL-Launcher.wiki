@@ -8,6 +8,16 @@ UXL Launcher Theme Engine is currently at version 1.01.
 
 Although the primary file extension for UXL Launcher themes is XML, regular text files are also officially supported. Other file extensions, such as JS (JavaScript) or VB (Visual Basic) may work, though it's not recommended.
 
+## Previewing your custom theme
+
+If you would like to preview your custom theme as you save it and click a button to update to the latest changes in your theme file, here are the steps needed:
+
+1. Create a copy of `UXL-Launcher.exe.config` next to the main EXE file (`UXL-Launcher.exe`).
+2. Open the config file (`UXL-Launcher.exe.config`) in your favorite text editor, such as [Notepad++](https://notepad-plus-plus.org/).
+3. Find the XML element/tag under `userSettings` for `debugmodeShowLabels`.
+4. Change the `value` property of this setting from `False` to `True`.
+5. Restart UXL Launcher.
+
 ## Making a custom theme
 
 At a minimum, all UXL Launcher themes must have at least the opening and closing root XML elements (tags) as shown below:
