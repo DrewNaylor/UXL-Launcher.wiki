@@ -1,8 +1,4 @@
-Please note that this page isn't ready yet and it was created just to have a link in the Version 3.1 Release Candidate 1 changelog ready for people to click on for when it is ready.
-
-This page will include info on turning on debug labels (to have an easy way to preview the theme file as it's saved), configuring the custom theme file to use to be the one the theme designer wants, what must be included in a custom theme, things that can be changed with a custom theme, and information on how the `UseThemeEngineVersion` XML element works in the theme engine itself.
-
-UXL Launcher Theme Engine is currently at version 1.01.
+The UXL Launcher Theme Engine is currently at version 1.01 and is the version used in UXL Launcher Version 3.1.
 
 If you just want to jump right in and figure everything out yourself and want to modify a basic, pre-existing theme, you can [use the Default theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/DefaultTheme_XML.xml). If, however, you want to use a theme with flat buttons, you can [use the Maudern theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/MaudernTheme_XML.xml). Otherwise, you can read on to find out how to make your own theme, or [skip ahead to the part where it's described](#making-a-custom-theme).
 
@@ -88,6 +84,8 @@ it's recommended to provide a link to the license as well if it makes sense.)</D
   <UseThemeEngineVersion>1.01</UseThemeEngineVersion>
 </UXL_Launcher_Theme>
 ```
+
+The `UseThemeEngineVersion` element/tag is used if there's a change in a newer version of the theme engine that could cause issues with custom themes that theme designers want to avoid. Some changes can't be avoided simply because they're not actually in with the code that reads the theme colors, but most changes should be able to be avoided by keeping the number for `UseThemeEngineVersion` at a number before the undesired change. Each time the theme engine is updated, it will be mentioned in the changelog. Because it might only be mentioned then, it's recommended to only design themes using the [latest stable release of UXL Launcher](https://github.com/DrewNaylor/UXL-Launcher/releases/latest) unless you're feeling adventurous. More details are available in the code example above.
 
 If any of the theme info elements/tags are missing from the custom theme file, they'll simply be replaced with `(No [element/tag] specified)`, with the exception of the `<UseThemeEngineVersion>` element/tag. This tag is described above in the template. If the version number specified is less than `1.01`, then the theme engine will set it to `1.01`.
 
