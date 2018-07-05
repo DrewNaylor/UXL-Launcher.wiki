@@ -4,7 +4,7 @@ The theme list and theme details may vary by version of UXL Launcher and the inf
 The version of the theme engine each theme file works with is presented in the "Version" column as follows: 
 `v1.0 (TE 1.01)`. The first number is the file's version number and the `TE` number that follows it is the version of the theme engine that it works with. Themes missing a number are automatically assumed to be compatible with version 1.01.
 
-In addition to the themes listed here, custom themes are supported. Simply choose the `(Custom)` entry in the `Theme list` dropdown box under `Tools>Options...>Personalization tab`, then either use the `Browse...` button to select a custom theme file or paste the exact file location of the custom theme file into the available textbox, then hit `Save`.
+In addition to the themes listed here, custom themes are supported. Simply choose the `(Custom)` entry in the `Theme list` dropdown box under `Tools>Options...>Personalization tab`, then either use the `Browse...` button to select a custom theme file or paste the exact file location of the custom theme file into the available textbox, then hit `Save`. There's a wiki page on [how to make your own custom theme](https://github.com/DrewNaylor/UXL-Launcher/wiki/How-to-Make-a-Custom-Theme-for-UXL-Launcher), if you like.
 
 | Theme name | Description | Version | Author | Link |
 |------------|-------------|---------|--------|------|
