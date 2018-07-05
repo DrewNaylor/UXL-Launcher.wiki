@@ -186,3 +186,14 @@ Here's an example of a light yellow background for the statusbar. You can paste 
         <BackColor>LightYellow</BackColor>
       </StatusBar>
 ```
+
+#### Label
+
+This only applies to the debug labels for now (Theme Engine Version 1.01), but here is an example of labels with a transparent background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<StatusBar>`. This label is just the standard Windows Forms label.
+
+```xml
+      <Label>
+        <BackColor>Transparent</BackColor>
+        <ForeColor>Black</ForeColor>
+      </Label>
+```
