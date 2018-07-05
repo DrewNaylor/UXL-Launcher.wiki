@@ -151,4 +151,11 @@ This time, there's no "Flat" option for the groupboxes, so that means it's time 
 
 #### Flow Layout Panel
 
-On the main window for UXL Launcher, there's a single flow layout panel behind the groupboxes that is responsible for making sure the groupboxes don't get messed up when running on a HiDPI device. Below is an example of the flow layout panel with a light blue background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<Button>`. These groupboxes are just the standard Windows Forms groupboxes.
+On the main window for UXL Launcher, there's a single flow layout panel behind the groupboxes that is responsible for making sure the groupboxes don't get messed up when running on a HiDPI device. Below is an example of the flow layout panel with a light green background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<GroupBox>`. This flow layout panel is just the standard Windows Forms flow layout panel.
+
+```xml
+      <FlowLayoutPanel>
+        <BackColor>LightGreen</BackColor>
+        <ForeColor>Black</ForeColor>
+      </FlowLayoutPanel>
+```
