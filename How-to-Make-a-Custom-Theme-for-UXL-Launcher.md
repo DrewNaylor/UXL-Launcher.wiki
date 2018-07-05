@@ -86,7 +86,7 @@ If any of the theme info elements/tags are missing from the custom theme file, t
 
 ### Custom theme colors
 
-Once you've [filled out your theme info section](#custom-theme-info), you can get started on the custom theme colors. You're not limited to just using basic colors like `Red`, `Blue`, or `Yellow`. Rather, you can also use HTML color codes such as `0xF1F1F1` (the `0x` needs to be added or it won't work) or even system colors like `Control` (gray-ish default Windows Forms background color) or `ControlText` (default Windows Forms text color) or even `Transparent`, if you don't want to set a color for a particular control type. Re-using the template from above (but without the theme info template; that'll be left above to reduce clutter), here's what the theme colors part looks like:
+Once you've [filled out your theme info section](#custom-theme-info), you can get started on the custom theme colors. You're not limited to just using basic colors like `Red`, `Blue`, or `Yellow`. Rather, you can also use HTML color codes such as `0xF1F1F1` (the `0x` needs to be added or it won't work) or even system colors like `Control` (gray-ish default Windows Forms background color) or `ControlText` (default Windows Forms text color) or even `Transparent`, if you don't want to set a color for a particular control type. Any missing or invalid colors will just use the default value. Re-using the template from above (but without the theme info template; that'll be left above to reduce clutter), here's what the theme colors part looks like:
 
 ```xml
 <UXL_Launcher_Theme>
