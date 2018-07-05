@@ -8,7 +8,7 @@ If you just want to jump right in and figure everything out yourself and want to
 
 ## Note about which Windows Forms properties are used
 
-The UXL Launcher Theme Engine mostly just uses the standard Windows Forms properties, but some properties are custom. Here's a list of the custom ones present in the `uxlProToolstripRenderer` class at the bottom of `[UXLLauncher_ThemeEngine.vb](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/UXLLauncher_ThemeEngine.vb)`:
+The UXL Launcher Theme Engine mostly just uses the standard Windows Forms properties, but some properties are custom. Here's a list of the custom ones present in the `uxlProToolstripRenderer` class at the bottom of [`UXLLauncher_ThemeEngine.vb`](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/UXLLauncher_ThemeEngine.vb):
 
 - MenuItem BackColor is referred to in code as `DropdownBackColor`
 
