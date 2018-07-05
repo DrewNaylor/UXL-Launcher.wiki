@@ -138,7 +138,7 @@ The buttons from the example below will be flat with gray background color, whit
 
 #### Groupboxes
 
-The next category in the example theme is for the groupboxes. Below is an example of groupboxes with a light blue background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<Button>`. These groupboxes are just the standard Windows Forms groupboxes.
+The next category in the example theme is for the groupboxes. Below is an example of groupboxes with a light blue background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<Button>`. These groupboxes are just the standard Windows Forms groupboxes and the corners might look kinda bad when using background colors other than `Transparent` because the color extends into the area with the header.
 
 ```xml
       <GroupBox>
