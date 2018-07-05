@@ -211,5 +211,29 @@ This only applies to the textbox on the bottom-right that shows the full path us
 
 #### MenuItem
 
-The MenuItem colors refer to the dropdown items in the menubar.
+The MenuItem colors refer to the dropdown items in the menubar. Refer to the [menubar section](#menubar) for more details on menubar background colors.
 
+The example below has light yellow background colors, black text, and a yellow-to-light yellow left-to-right horizontal gradient in the left item image margin. This example is a bit more advanced than the others, so more detail is provided in the code below. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<TextBox>`. MenuItem BackColor and the image margin gradient colors are [custom properties](#note-about-which-windows-forms-properties-are-used) not usually available in Windows Forms, though the MenuItems themselves are the standard Windows Forms ones.
+
+```xml
+      <MenuItem>
+        <!-- Background color for menubar dropdown items. -->
+        <BackColor>LightYellow</BackColor>
+        <!-- Text color for menubar dropdown items. -->
+        <ForeColor>ControlText</ForeColor>
+        <ImageMarginGradient>
+          <!-- The "ImageMarginGradient" is the small box on the
+          left side of many Windows dropdown menu items. 
+          Make sure to include the "0x" at the beginning
+          of HTML color codes or they might not work, though
+          you can also just use regular words like "Red" or "Blue".-->
+          
+          <!-- "StartColor" is the color on the left side of
+          the image margin's gradient. -->
+          <StartColor>Yellow</StartColor>
+          <!-- "EndColor" is the color on the right side of
+          the image margin's gradient. -->
+          <EndColor>LightYellow</EndColor>
+        </ImageMarginGradient>
+      </MenuItem>
+```
