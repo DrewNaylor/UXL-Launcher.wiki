@@ -165,3 +165,15 @@ Below is an example of the flow layout panel with a light green background and b
         <ForeColor>Black</ForeColor>
       </FlowLayoutPanel>
 ```
+
+#### Statusbar
+
+For the main window's statusbar, there's only the option to set its background color. But don't worry, because you can also set the text color for statusbar <i>labels</i> in the [Status labels](#status-labels) section below.
+
+Here's an example of a light yellow background for the statusbar.
+
+```xml
+      <StatusBar>
+        <BackColor>LightYellow</BackColor>
+      </StatusBar>
+```
