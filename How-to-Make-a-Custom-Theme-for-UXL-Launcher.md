@@ -116,3 +116,22 @@ The first theme color in the example theme file is for buttons. An example of a 
       </Button>
 ```
 
+The example theme will use the code presented above for buttons, but you could also use flat buttons if you wanted to. Nowadays, it seems like most companies want their design to be flat so that they're "modern", for some reason. Here's an example of flat buttons using the button colors from the [Maudern theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/MaudernTheme_XML.xml). Please note that the theme engine doesn't support changing the size of flat button borders or changing the button click color at the moment (as of July 4, 2018).
+
+The buttons from the example below will be flat with gray background color, white text, and a light gray border.
+
+```xml
+      <Button>
+        <BackColor>Gray</BackColor>
+        <ForeColor>White</ForeColor>
+        <!-- The FlatStyle determines the "depth" of the buttons. This can be set
+        to either "Flat" or "Standard". Anything else will be set to "Standard".
+        Quotation marks are not supported. -->
+        <FlatStyle>Flat</FlatStyle>
+        <!-- Anything within the "FlatAppearance" element will only be used if
+        "FlatStyle" is set to "Flat". -->
+        <FlatAppearance>
+          <BorderColor>LightGray</BorderColor>
+        </FlatAppearance>
+      </Button>
+```
