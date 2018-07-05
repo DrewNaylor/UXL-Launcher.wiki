@@ -220,7 +220,7 @@ The example below has light yellow background colors, black text, and a yellow-t
         <!-- Background color for menubar dropdown items. -->
         <BackColor>LightYellow</BackColor>
         <!-- Text color for menubar dropdown items. -->
-        <ForeColor>ControlText</ForeColor>
+        <ForeColor>Black</ForeColor>
         <ImageMarginGradient>
           <!-- The "ImageMarginGradient" is the small box on the
           left side of many Windows dropdown menu items. 
@@ -249,4 +249,24 @@ This example uses a background color of LightYellow to blend with the MenuItem B
         <!-- Background color for the menubar itself. -->
         <BackColor>LightYellow</BackColor>
       </MenuBar>
+```
+
+#### Status label
+
+These are the settings for all status labels in the [statusbar](#statusbar).
+
+This example uses a background color of Transparent, a text color of black, no borders, and if there were borders, they would be flat. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<MenuBar>`. This status label is just the standard Windows Forms status label.
+
+```xml
+      <StatusLabel>
+        <BackColor>Transparent</BackColor>
+        <ForeColor>Black</ForeColor>
+        
+        <!--Accepted BorderSides values are None, Top, Bottom, Left, Right, and All. Other values will be set to None.-->
+        <BorderSides>None</BorderSides>
+
+        <!--Accepted BorderStyle values are Adjust, Bump, Etched, Flat, Raised, RaisedInner, RaisedOuter, Sunken, SunkenInner,
+        and SunkenOuter. Other values will be set to Flat. BorderSides must be something other than None for this to work.-->
+        <BorderStyle>Flat</BorderStyle>
+      </StatusLabel>
 ```
