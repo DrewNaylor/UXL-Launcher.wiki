@@ -211,7 +211,7 @@ This only applies to the textbox on the bottom-right that shows the full path us
 
 #### MenuItem
 
-The MenuItem colors refer to the dropdown items in the menubar. Refer to the [menubar section](#menubar) for more details on menubar background colors. When hovering the mouse or clicking on a menuitem, the text color will change to the `ControlText` color as of Theme Engine Version 1.01.
+The MenuItem colors refer to the dropdown items in the menubar and the items in the Quickmenu. Refer to the [menubar section](#menubar) for more details on menubar background colors. When hovering the mouse or clicking on a menuitem, the text color will change to the `ControlText` color as of Theme Engine Version 1.01.
 
 The example below has light yellow background colors, black text, and a yellow-to-light yellow left-to-right horizontal gradient in the left item image margin. This example is a bit more advanced than the others, so more detail is provided in the code below. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<TextBox>`. MenuItem BackColor and the image margin gradient colors are [custom properties](#note-about-which-windows-forms-properties-are-used) not usually available in Windows Forms, though the MenuItems themselves are the standard Windows Forms ones.
 
@@ -241,3 +241,12 @@ The example below has light yellow background colors, black text, and a yellow-t
 #### MenuBar
 
 This is the background color for the menubar itself. The text color is taken from the [MenuItem ForeColor](#menuitem).
+
+This example uses a background color of LightYellow to blend with the MenuItem BackColor. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<MenuItem>`. This MenuBar is just the standard Windows Forms MenuStrip, but I called it a "menubar" because that's what most people call it.
+
+```xml
+      <MenuBar>
+        <!-- Background color for the menubar itself. -->
+        <BackColor>LightYellow</BackColor>
+      </MenuBar>
+```
