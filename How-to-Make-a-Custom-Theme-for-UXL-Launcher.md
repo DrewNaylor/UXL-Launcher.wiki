@@ -110,7 +110,7 @@ Once you've [filled out your theme info section](#custom-theme-info), you can ge
 </UXL_Launcher_Theme>
 ```
 
-All the theme colors go between the `<Theme_Colors>` opening and closing tags, and the `<theme_info_template_goes_here />` tag is where the theme info would go, but I removed it from this particular code block because it would take up too much space. The example theme code and screenshot will be available at the end of this wiki page, though. Please be aware that the resulting custom theme example might not look very good, but that's only to have each control visibly identifiable (unless it's text, in which case it'll be the color that's the most easily distinguishable from the background and might be the same in different areas.).
+All the theme colors go between the `<Theme_Colors>` opening and closing tags, and the `<theme_info_template_goes_here />` tag is where the theme info would go, but I removed it from this particular code block because it would take up too much space. The [example theme code](#complete-custom-theme-example) and screenshot (screenshot may not be ready for a while) will be available at the end of this wiki page, though. Please be aware that the resulting custom theme example might not look very good, but that's only to have each control visibly identifiable (unless it's text, in which case it'll be the color that's the most easily distinguishable from the background and might be the same in different areas.).
 
 Now we'll get started on the actual colors!
 
@@ -269,4 +269,93 @@ This example uses a background color of Transparent, a text color of black, no b
         and SunkenOuter. Other values will be set to Flat. BorderSides must be something other than None for this to work.-->
         <BorderStyle>Flat</BorderStyle>
       </StatusLabel>
+```
+
+## Complete custom theme example
+
+This is the final result of all the steps on this page to making a custom theme. If you want to use it yourself, you can. You can also modify it if you want to, but please state that it's modified from the original. The screenshots aren't ready yet.
+
+```xml
+<UXL_Launcher_Theme>
+  <Title>Example Custom Theme</Title>
+  <Description>This is an example of a custom theme for UXL Launcher. You can modify this theme if you want to, but please state that it's modified from the original.</Description>
+  <Version>v1.0-example</Version>
+  <Author>Drew Naylor</Author>
+
+  <!-- "UseThemeEngineVersion" is used to specify the version of the
+  UXL Launcher Theme Engine to use in case there are changes in newer
+  versions of the theme engine that designers or developers don't want
+  to use. Version 1.01 is the oldest version number available and anything
+  smaller than that will automatically be set to 1.01 at runtime. -->
+  <UseThemeEngineVersion>1.01</UseThemeEngineVersion>
+      <Theme_Colors>
+      <Button>
+        <BackColor>Maroon</BackColor>
+        <ForeColor>White</ForeColor>
+      </Button>
+      
+      <GroupBox>
+        <BackColor>LightBlue</BackColor>
+        <ForeColor>Black</ForeColor>
+      </GroupBox>
+
+      <FlowLayoutPanel>
+        <BackColor>LightGreen</BackColor>
+        <ForeColor>Black</ForeColor>
+      </FlowLayoutPanel>
+      
+      <StatusBar>
+        <BackColor>LightYellow</BackColor>
+      </StatusBar>
+
+      <Label>
+        <BackColor>Transparent</BackColor>
+        <ForeColor>Black</ForeColor>
+      </Label>
+
+      <TextBox>
+        <BackColor>Plum</BackColor>
+        <ForeColor>Black</ForeColor>
+      </TextBox>
+
+      <MenuItem>
+        <!-- Background color for menubar dropdown items. -->
+        <BackColor>LightYellow</BackColor>
+        <!-- Text color for menubar dropdown items. -->
+        <ForeColor>Black</ForeColor>
+        <ImageMarginGradient>
+          <!-- The "ImageMarginGradient" is the small box on the
+          left side of many Windows dropdown menu items. 
+          Make sure to include the "0x" at the beginning
+          of HTML color codes or they might not work, though
+          you can also just use regular words like "Red" or "Blue".-->
+          
+          <!-- "StartColor" is the color on the left side of
+          the image margin's gradient. -->
+          <StartColor>Yellow</StartColor>
+          <!-- "EndColor" is the color on the right side of
+          the image margin's gradient. -->
+          <EndColor>LightYellow</EndColor>
+        </ImageMarginGradient>
+      </MenuItem>
+
+      <MenuBar>
+        <!-- Background color for the menubar itself. -->
+        <BackColor>LightYellow</BackColor>
+      </MenuBar>
+      
+      <StatusLabel>
+        <BackColor>Transparent</BackColor>
+        <ForeColor>Black</ForeColor>
+        
+        <!--Accepted BorderSides values are None, Top, Bottom, Left, Right, and All. Other values will be set to None.-->
+        <BorderSides>None</BorderSides>
+
+        <!--Accepted BorderStyle values are Adjust, Bump, Etched, Flat, Raised, RaisedInner, RaisedOuter, Sunken, SunkenInner,
+        and SunkenOuter. Other values will be set to Flat. BorderSides must be something other than None for this to work.-->
+        <BorderStyle>Flat</BorderStyle>
+      </StatusLabel>
+
+  </Theme_Colors>
+</UXL_Launcher_Theme>
 ```
