@@ -86,7 +86,7 @@ If any of the theme info elements/tags are missing from the custom theme file, t
 
 ### Custom theme colors
 
-Once you've [filled out your theme info section](#custom-theme-info), you can get started on the custom theme colors. Re-using the template from above (but without the theme info template; that'll be left above to reduce clutter), here's what the theme colors part looks like:
+Once you've [filled out your theme info section](#custom-theme-info), you can get started on the custom theme colors. You're not limited to just using basic colors like `Red`, `Blue`, or `Yellow`. Rather, you can also use HTML color codes such as `0xF1F1F1` (the `0x` needs to be added or it won't work) or even system colors like `Control` (gray-ish default Windows Forms background color) or `ControlText` (default Windows Forms text color) or even `Transparent`, if you don't want to set a color for a particular control type. Re-using the template from above (but without the theme info template; that'll be left above to reduce clutter), here's what the theme colors part looks like:
 
 ```xml
 <UXL_Launcher_Theme>
@@ -147,4 +147,8 @@ The next category in the example theme is for the groupboxes. Below is an exampl
       </GroupBox>
 ```
 
-This time, there's no "Flat" option for the groupboxes, so that means it's time for the [Flow Layout Panel colors]().
+This time, there's no "Flat" option for the groupboxes, so that means it's time for the [Flow Layout Panel colors](#flow-layout-panel).
+
+#### Flow Layout Panel
+
+On the main window for UXL Launcher, there's a single flow layout panel behind the groupboxes that is responsible for making sure the groupboxes don't get messed up when running on a HiDPI device. Below is an example of the flow layout panel with a light blue background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<Button>`. These groupboxes are just the standard Windows Forms groupboxes.
