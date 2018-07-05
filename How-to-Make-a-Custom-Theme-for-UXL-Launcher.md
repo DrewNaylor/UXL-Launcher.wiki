@@ -168,9 +168,9 @@ Below is an example of the flow layout panel with a light green background and b
 
 #### Statusbar
 
-For the main window's statusbar, there's only the option to set its background color. But don't worry, because you can also set the text color for statusbar <i>labels</i> in the [Status labels](#status-labels) section below.
+For the main window's statusbar, there's only the option to set its background color. But don't worry, because you can also set the text color for statusbar <i>labels</i> (currently only one exists in the app) in the [Status label](#status-label) section below.
 
-Here's an example of a light yellow background for the statusbar.
+Here's an example of a light yellow background for the statusbar. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<FlowLayoutPanel>`. This statusbar is just the standard Windows Forms statusbar.
 
 ```xml
       <StatusBar>
