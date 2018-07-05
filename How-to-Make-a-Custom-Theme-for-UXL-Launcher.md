@@ -107,7 +107,9 @@ Now we'll get started on the actual colors!
 
 #### Buttons
 
-The first theme color in the example theme file is for buttons. An example of a button with white text (ForeColor) and maroon (similar to red) background color (BackColor) is available below. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag. These buttons are just the standard Windows Forms buttons.
+The first theme color in the example theme file is for buttons. 
+
+An example of a button with white text (ForeColor) and maroon (similar to red) background color (BackColor) is available below. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag. These buttons are just the standard Windows Forms buttons.
 
 ```xml
       <Button>
@@ -138,7 +140,9 @@ The buttons from the example below will be flat with gray background color, whit
 
 #### Groupboxes
 
-The next category in the example theme is for the groupboxes. Below is an example of groupboxes with a light blue background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<Button>`. These groupboxes are just the standard Windows Forms groupboxes and the corners might look kinda bad when using background colors other than `Transparent` because the color extends into the area with the header.
+The next category in the example theme is for the groupboxes.
+
+Below is an example of groupboxes with a light blue background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<Button>`. These groupboxes are just the standard Windows Forms groupboxes and the corners might look kinda bad when using background colors other than `Transparent` because the color extends into the area with the header.
 
 ```xml
       <GroupBox>
@@ -151,7 +155,9 @@ This time, there's no "Flat" option for the groupboxes, so that means it's time 
 
 #### Flow Layout Panel
 
-On the main window for UXL Launcher, there's a single flow layout panel behind the groupboxes that is responsible for making sure the groupboxes don't get messed up when running on a HiDPI device. Below is an example of the flow layout panel with a light green background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<GroupBox>`. This flow layout panel is just the standard Windows Forms flow layout panel.
+On the main window for UXL Launcher, there's a single flow layout panel behind the groupboxes that is responsible for making sure the groupboxes don't get messed up when running on a HiDPI device.
+
+Below is an example of the flow layout panel with a light green background and black text color. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<GroupBox>`. This flow layout panel is just the standard Windows Forms flow layout panel.
 
 ```xml
       <FlowLayoutPanel>
