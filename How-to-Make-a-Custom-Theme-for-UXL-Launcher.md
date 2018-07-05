@@ -197,3 +197,14 @@ This only applies to the debug labels for now (Theme Engine Version 1.01), but h
         <ForeColor>Black</ForeColor>
       </Label>
 ```
+
+#### Textbox
+
+This only applies to the textbox on the bottom-right that shows the full path used for launching apps for now (Theme Engine Version 1.01), but here's an example of a textbox with a plum background and black text. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<Label>`. This textbox is just the standard Windows Forms textbox.
+
+```xml
+      <TextBox>
+        <BackColor>Plum</BackColor>
+        <ForeColor>Black</ForeColor>
+      </TextBox>
+```
