@@ -10,7 +10,9 @@ If you just want to jump right in and figure everything out yourself and want to
 
 The UXL Launcher Theme Engine mostly just uses the standard Windows Forms properties, but some properties are custom. Here's a list of the custom ones present in the `uxlProToolstripRenderer` class at the bottom of [`UXLLauncher_ThemeEngine.vb`](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/UXLLauncher_ThemeEngine.vb):
 
-- MenuItem BackColor is referred to in code as `DropdownBackColor`
+- MenuItem BackColor in theme files is referred to in code as `DropdownBackColor`
+- `TextHighlightColor` in code is automatically set to `ControlText`; it's used when the user hovers over or clicks on a menuitem and can't yet be overridden. If this is a standard property, then I forgot.
+- The MenuItem ImageMarginGradient StartColor and EndColor in theme files are both referred to as `ImageMarginGradientStartColor` and `ImageMarginGradientEndColor` in code, respectively.
 
 ## Supported file extensions
 
