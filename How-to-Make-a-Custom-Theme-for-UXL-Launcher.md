@@ -65,7 +65,9 @@ If you want to, you can copy the code above into your custom theme file to make 
 ### Custom theme info
 
 Manually adding an XML namespace is not required because one is added to each theme file as it's read automatically. The original file isn't modified, though.
+
 `xmlns:uxl="https://drewnaylor.github.io/xml"`
+
 The above example isn't exactly how it's presented in code, but should be close enough for anyone wondering what namespace is being used for theme files. The `/xml` in the address above is just made up for the sake of an XML namespace.
 
 Most theme designers will want some identifying information for their custom themes, so you can use the template below to help you with this:
