@@ -1,4 +1,4 @@
-This is a list of settings used in the UXL Launcher config file.
+This is a list of settings used in the UXL Launcher config file. Any settings that don't say how to change them must be changed in the config file (`UXL-Launcher.exe.config`)
 
 | Setting name | Default value | Description |
 |--------------|---------------|-------------|
@@ -13,3 +13,4 @@ This is a list of settings used in the UXL Launcher config file.
 | enableThemeEngine | False | Enables or disables the theme engine. When enabled, it allows you to change the colors of the UXL Launcher main window and Quickmenu (the system tray icon context menu) via predefined or custom themes. This setting first appeared in version 3.1 and can be changed from `Tools>Options...>Personalization tab>Enable UXL Launcher Theme Engine (requires application restart) checkbox`. |
 | debugmodeShowThemeEngineOutput | False | If this is enabled (`True`) and the theme engine is enabled, theme engine output such as error messages and other status will be displayed in the Visual Studio Immediate Window and any other configured debug listeners which can make custom theme designing easier. This setting first appeared in version 3.1. |
 | hideWhenMinimized | False | When enabled, the main window will be hidden from the taskbar when it's minimized. To bring it back, either double-click the Quickmenu icon in the system tray or right-click the Quickmenu icon and click `Show UXL Launcher`. When the main window is hidden, you can still use the Quickmenu to launch apps, open the Options window, and exit UXL Launcher. This setting first appeared in version 3.1 and can be changed from `View>Hide When Minimized`. |
+| userCustomThemePath | (empty) | This is the path to the custom theme the user wants to use, if they want to use a custom theme. This setting first appeared in version 3.1 and can be changed from `Tools>Options...>Personalization tab>Custom theme path textbox`. |
