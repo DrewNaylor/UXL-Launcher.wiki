@@ -112,6 +112,38 @@ Update 3 also added this column.
 
 ---
 
+## Version 2.4.6012.2704 64-bit Changelog
+
+This changelog is from an old version of Drew's App Launcher when it was still called "App Launcher Drew N. Edition for Microsoft Office 2010 ProPlus". Some of this changelog can be found in the old changelogs above, but there were a few changes in newer versions of this changelog that differ from this version that I wanted to preserve.
+
+This was copied straight from the "Version History" column and includes the tabs that I put into the original text so that words wrapped to the next line.
+
+At this point, I wrote the 64-bit vs. 32-bit as "Compiled for 64-bit systems with a 32-bit installation of Office 2010". If you're wondering about the version number, I was experimenting with having Visual Studio automatically change the version number on build.
+
+Something else I could add is that this version had a large "About Window" button in the middle column that didn't do anything at this point. I was also going to work on an application launcher for use with common Mario 64 editing tools and this version was found in the Bin\Debug folder, but I never actually changed anything for it to be a Mario 64 editing tool launcher.
+
+```
+What's New
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Version 2.4
+----------------------------------------
+
+32-Bit and 64-Bit Editions:
+===============
+
+Update 3 changed the shortcut on my	About page to work.
+Update 2 added some new features.
+
+64-Bit Edition:
+===============
+
+Update 3 changed some text in the	About page.
+Update 3 also added this column.
+```
+
+---
+
 # Below are the changelogs from the Releases page.
 
 ---
