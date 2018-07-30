@@ -118,7 +118,9 @@ This changelog is from an old version of Drew's App Launcher when it was still c
 
 This was copied straight from the "Version History" column and includes the tabs that I put into the original text so that words wrapped to the next line.
 
-At this point, I wrote the 64-bit vs. 32-bit as "Compiled for 64-bit systems with a 32-bit installation of Office 2010". If you're wondering about the version number, I was experimenting with having Visual Studio automatically change the version number on build.
+At this point, I wrote the 64-bit vs. 32-bit as "Compiled for 64-bit systems with a 32-bit installation of Office 2010". If you're wondering about the version number, I was experimenting with having Visual Studio automatically change the version number on build. Additionally, this version's file version number is 2.4.2.0.
+
+As I was digging in the files for this version, I discovered an `app.publish\Application Files\MSOfficeAppLauncher_2_4_2_8` folder and the app launcher EXE file version was 2.4.0.2, while the About tab reported "Version 2.4, Update 3".
 
 Something else I could add is that this version had a large "About Window" button in the middle column that didn't do anything at this point. I was also going to work on an application launcher for use with common Mario 64 editing tools and this version was found in the Bin\Debug folder, but I never actually changed anything for it to be a Mario 64 editing tool launcher.
 
