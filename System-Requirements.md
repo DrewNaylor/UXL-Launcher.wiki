@@ -18,9 +18,9 @@ To run UXL Launcher, your computer requires the following:
   - 32-bit: 3 GB space free.
   - 64-bit: 3 GB space free.
 
-- To properly view the License and Acknowledgements in the About window, you'll need Internet Explorer if you're using Version 3.0. Version 3.1 removes this requirement.
-
 - Note that you might have problems with running this on corporate computers. The ClickOnce security settings are disabled in UXL Launcher due to Visual Studio building problems.
+
+- Disk space, RAM, and CPU frequency requirements are based on the .Net Framework 4.6.1 requirements. UXL Launcher itself is quite small.
 
 ## Building UXL Launcher from Source: System Requirements and Guide
 
