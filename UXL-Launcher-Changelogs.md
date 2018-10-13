@@ -1,6 +1,12 @@
 This wiki page contains the changelogs for UXL Launcher and acts as an archive. You can view the old changelogs [here](../wiki/old-changelogs). Each version header links to the corresponding release on GitHub.
 
-## [UXL Launcher Version 3.0 Release Candidate 1](../releases/tag/v3.0-rc1) - Released December 9, 2016
+## Changelogs:
+
+
+
+---
+
+### [UXL Launcher Version 3.0 Release Candidate 1](../releases/tag/v3.0-rc1) - Released December 9, 2016
 
 I am pleased to announce the release of UXL Launcher version 3.0 Release Candidate 1 after three (3) months of work! If all goes well this will be the final 3.0 Stable release with few modifications. If you notice any major bugs that aren't mentioned in the [Known Issues](https://github.com/DrewNaylor/UXL-Launcher/labels/known%20issue), please report them in the [Issues tab](https://github.com/DrewNaylor/UXL-Launcher/issues).
 
