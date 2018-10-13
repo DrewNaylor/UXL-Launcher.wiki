@@ -6,6 +6,8 @@ This wiki page contains the changelogs for UXL Launcher and acts as an archive. 
 - [Changelogs](#changelogs)
   - [UXL Launcher Version 3.1 Stable](#uxl-launcher-version-31-stable---released-july-10-2018)
   - [UXL Launcher Version 3.1 Release Candidate 1](#uxl-launcher-version-31-release-candidate-1---released-june-28-2018)
+  - [UXL Launcher Version 3.0 Stable](#uxl-launcher-version-30-stable---released-december-23-2016)
+  - [UXL Launcher Version 3.0 Release Candidate 1](#uxl-launcher-version-30-release-candidate-1---released-december-9-2016)
 
 ## Changelogs
 
