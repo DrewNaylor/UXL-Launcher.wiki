@@ -10,7 +10,7 @@ If there are other locations not listed below, please [create an issue](https://
 | Office Professional Plus 2010 | 32-bit | 32-bit | MSI | "C:\Program Files\Microsoft Office\Office14" |
 | Office 2013 via Office 365 Home | 64-bit | 32-bit | Office 365 (C2R) | "C:\Program Files\Microsoft Office 15\root\office15" |
 | Office Professional Plus 2013 | 64-bit | 32-bit | MSI | "C:\Program Files (x86)\Microsoft Office\Office15" |
-| Office 2016 via Office 365 Home and from retail | 64-bit | 32-bit | Office 365 (C2R) | "C:\Program Files (x86)\Microsoft Office\root\Office16" |
+| Office 2016 via Office 365 Home/Office 2016 from retail key card | 64-bit | 32-bit | Office 365 (C2R) | "C:\Program Files (x86)\Microsoft Office\root\Office16" |
 | Office 2016 via Access Runtime 2016 and Visio Viewer version 16 (Office 2016?) | 64-bit | 32-bit | MSI | "C:\Program Files (x86)\Microsoft Office\Office16" |
 | Office 2019 (Home and Student Retail) | 64-bit | 32-bit | Retail key from Microsoft's website; not Office 365 (C2R) | "C:\Program Files (x86)\Microsoft Office\root\Office16" |
 
