@@ -1,3 +1,70 @@
+Following list based on this comment:
+https://gist.github.com/pierrejoubert73/902cc94d79424356a8d20be2b382e1ab#gistcomment-3208914
+for using a collapse-able list-item:
+- example 1
+  - example 2
+    <details> <summary>test</summary>
+
+     ```vbnet
+	' ' libportablethemeengine.vb:
+	'
+    ' Safe color validation uses regex to make sure the color
+    ' that's being applied to a given control is a valid HTML color.
+    ' If it's not a valid HTML color, it's looked up in the system colors
+    ' list. Disabling safe color validation enables fast color validation,
+    ' which relies on an exception handler to make sure colors are valid like TE1.x.
+    ' See more details in TE2DotXLoader.GetThemeColor.
+    ' 
+	' ' TE2DotXLoader.vb:
+	' ' GetThemeColor() function
+	' ' When safe color validation is enabled:
+	'
+	' If the calling application wants to use safe color
+    ' validation, then we'll use it.
+    ' During testing, it seemed to generally be around
+    ' 20-40 ms to re-apply a theme, and somewhere between
+    ' 60-90 ms (rarely as high as 140 ms or more) to apply
+    ' a theme on startup. These numbers are based on
+    ' UXL Launcher version 3.3, and it was temporarily
+    ' redirected to use PortableThemeEngine instead
+    ' of the built-in one. These numbers can vary
+    ' depending on the theme. For example, the Default
+    ' theme generally seemed to be around 20-30 ms to re-apply.
+	'
+	' ' If the color in the theme isn't "LiteralNothing" and the
+	' ' color is valid whether as an HTML color or as a system color:
+	'
+	' If the color is a valid HTML or system color
+    ' and it's not LiteralNothing, return the color.
+    ' One situation where this could be confusing is
+    ' if the theme has something like #3 instead of
+    ' #363636. In this case, a color with alpha
+    ' transparency will be returned, and it might be
+    ' confusing. May be a good idea to make sure it has
+    ' a length of 3 numbers or 6 numbers.
+	'
+	' ' When it's disabled:
+	'
+	' If the calling application wants to use fast
+    ' color validation, rely on a try...catch block.
+    ' Generally fast color validation is around 10 ms to
+    ' re-apply a theme, and about 40 ms to apply a theme
+    ' for the first time. These numbers are from testing
+    ' PortableThemeEngine with UXL Launcher version 3.3.
+    ' Themes with colors that are invalid (such as ones
+    ' using "LiteralNothing" like the Default theme)
+    ' will take a lot longer to re-apply, sometimes upwards
+    ' of 60 ms or more. This is due to running into the
+    ' exception handler.
+    ' Themes that run into the exception handler can take
+    ' over 100 ms to apply on startup, sometimes taking more
+    ' than 140 ms.
+  ```
+  `note the newlines and indents - and the \ was added in front of ``` to escape the code-section (remove it for actual use)`
+</details>
+
+- example 4
+
 There are many changes to the theme engine in this pr, and I'm really glad this is finally ready to be merged.
 
 Added:
