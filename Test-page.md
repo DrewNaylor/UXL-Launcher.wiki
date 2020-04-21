@@ -3,7 +3,7 @@ https://gist.github.com/pierrejoubert73/902cc94d79424356a8d20be2b382e1ab#gistcom
 for using a collapse-able list-item:
 - example 1
   - example 2
-    <details> <summary>test</summary>
+  <details> <summary>test</summary>
 
      ```vbnet
 	' ' libportablethemeengine.vb:
@@ -72,7 +72,8 @@ Added:
   - Property `ThemeEngine.UseSafeColorValidation()`: Boolean; defaults to `True`. Determines whether fast or safe color validation is performed when assigning theme colors. 
     - Fast color validation: `UseSafeColorValidation() = False`. Works like TE1.x where invalid colors rely on a Try...Catch block to be set to the default in case they're invalid. This tends to be really fast (often around 10 ms [depending on the amount of forms to theme] or less to re-apply) if the colors are valid, but it can be a lot slower than safe color validation if a color or multiple colors are invalid (up to 100 ms or more).
     - Safe color validation: `UseSafeColorValidation() = True`. Default in TE2.x/PortableThemeEngine. Checks whether the color is a valid HTML color, and if it's not a valid HTML color, then it checks if it's in the systems colors list, before assigning the theme colors. If it's neither a valid HTML color nor a valid system color, the default color will be used instead. Tends to be about the same speed whether a color is valid or not (often around 40 ms depending on the number of forms to apply it to).
-    - <details><summary>Description from source:</summary>
+    - Description from source:
+     <details><summary>Click to show</summary>
 
     ```vbnet
 	' ' libportablethemeengine.vb:
@@ -129,8 +130,8 @@ Added:
     ' over 100 ms to apply on startup, sometimes taking more
     ' than 140 ms.
     ```
-</details>
-
+    </details>
+- test
   - Property `ThemeEngine.UseFullTE1DotXCompatibilityMode()`: Boolean; defaults to `False`. Determines whether theme files that say they support TE1.x/UXL Launcher Theme Engine (or don't say what they support, if the `UseThemeEngineVersion` node is missing) will be applied in a way that UXL Launcher Theme Engine would expect. For example, if the theme file doesn't support TE1.03 or greater, theme files won't be applied to forms other than ones named `aaformMainWindow`. Please don't set this to `True` or unexpected problems may occur if your application isn't UXL Launcher.
     - Description from source:
     ```vbnet
