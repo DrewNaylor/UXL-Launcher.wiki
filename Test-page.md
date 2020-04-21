@@ -131,7 +131,8 @@ Added:
     ' than 140 ms.
     ```
     </details>
-- test
+
+    - test
   - Property `ThemeEngine.UseFullTE1DotXCompatibilityMode()`: Boolean; defaults to `False`. Determines whether theme files that say they support TE1.x/UXL Launcher Theme Engine (or don't say what they support, if the `UseThemeEngineVersion` node is missing) will be applied in a way that UXL Launcher Theme Engine would expect. For example, if the theme file doesn't support TE1.03 or greater, theme files won't be applied to forms other than ones named `aaformMainWindow`. Please don't set this to `True` or unexpected problems may occur if your application isn't UXL Launcher.
     - Description from source:
     ```vbnet
