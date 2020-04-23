@@ -1,4 +1,4 @@
-The UXL Launcher Theme Engine is currently at version 1.01 and is the version used in UXL Launcher Version 3.1.
+The UXL Launcher Theme Engine is currently at version 1.02 and is the version used in UXL Launcher Version 3.2.
 
 If you just want to jump right in and figure everything out yourself and want to modify a basic, pre-existing theme, you can [use the Default theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/DefaultTheme_XML.xml). If, however, you want to use a theme with flat buttons, you can [use the Maudern theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/MaudernTheme_XML.xml). Otherwise, you can read on to find out how to make your own theme, or [skip ahead to the part where it's described](#making-a-custom-theme).
 
@@ -96,6 +96,8 @@ The `UseThemeEngineVersion` element/tag is used if there's a change in a newer v
 If any of the theme info elements/tags are missing from the custom theme file, they'll simply be replaced with `(No [element/tag] specified)`, with the exception of the `<UseThemeEngineVersion>` element/tag. This tag is described above in the template. If the version number specified is less than `1.01`, then the theme engine will set it to `1.01`.
 
 **Please note:** In UXL Launcher 3.1 Release Candidate 1 (and probably Version 3.1 Stable since it's not that major of a bug, all things considered) and UXL Launcher Theme Engine Version 1.01, [there is a bug/known issue where numbers such as `1.01.1` will crash UXL Launcher](https://github.com/DrewNaylor/UXL-Launcher/issues/126) with an exception of `System.InvalidCastException` because it's trying to convert the value from a string to a decimal type (decimal is the only way I could get the theme engine to have a number that I can do greater than/less than comparisons with). This bug will be fixed in UXL Launcher Version 3.2 and Theme Engine Version 1.02. Please note that this particular change won't be able to be avoided as it's not part of the code dealing with how colors are pulled from the theme file.
+
+This bug also appears in version 3.2/TE1.02, and occurs when a custom theme with an invalid string in the UseThemeEngineVersion node is chosen in the Options window. See [
 
 ### Custom theme colors
 
