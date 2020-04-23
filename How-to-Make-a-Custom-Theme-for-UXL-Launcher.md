@@ -101,7 +101,7 @@ This bug also appears in version 3.2/TE1.02, and occurs when a custom theme with
 
 ### Custom theme colors
 
-Once you've [filled out your theme info section](#custom-theme-info), you can get started on the custom theme colors. You're not limited to just using basic colors like `Red`, `Blue`, or `Yellow`. Rather, you can also use HTML color codes such as `0xF1F1F1` (the `0x` needs to be added or it won't work) or even system colors like `Control` (gray-ish default Windows Forms background color) or `ControlText` (default Windows Forms text color) or even `Transparent`, if you don't want to set a color for a particular control type. Any missing or invalid colors will just use the default value, but any invalid XML will cause the Default theme to be used instead. Re-using the template from above (but without the theme info template; that'll be left above to reduce clutter), here's what the theme colors part looks like:
+Once you've [filled out your theme info section](#custom-theme-info), you can get started on the custom theme colors. You're not limited to just using basic colors like `Red`, `Blue`, or `Yellow`. Rather, you can also use HTML color codes such as `#F1F1F1`, `0xF1F1F1` (the `0x` needs to be added or it won't work), or even system colors like `Control` (gray-ish default Windows Forms background color) or `ControlText` (default Windows Forms text color) or even `Transparent`, if you don't want to set a color for a particular control type (not allowed for certain properties like `TextBox BackColor`; controls that don't allow this will be set to the default color at runtime depending on the theme engine version and if it's noticed that the control doesn't support `Transparent` and transparent colors; an example of what's meant by "depending on the theme engine version" is that `TextBox BackColor`s that are transparent aren't reset to the default automatically until TE1.03, and as such will crash unless they're used on that version; please refer to the Microsoft Docs pages on what colors a particular control supports if you're unsure). Any missing or invalid colors will just use the default value, but any invalid XML will cause the Default theme to be used instead. Re-using the template from above (but without the theme info template; that'll be left above to reduce clutter), here's what the theme colors part looks like:
 
 ```xml
 <UXL_Launcher_Theme>
@@ -136,6 +136,8 @@ An example of a button with white text (ForeColor) and maroon (similar to red) b
 The example theme will use the code presented above for buttons, but you could also use flat buttons if you wanted to. Nowadays, it seems like most companies want their design to be flat so that they're "modern", for some reason. Here's an example of flat buttons using the button colors from the [Maudern theme](https://github.com/DrewNaylor/UXL-Launcher/blob/master/UXL-Launcher/VB%20Code-behind/Themes/MaudernTheme_XML.xml). Please note that the theme engine doesn't support changing the size of flat button borders or changing the button click color at the moment (as of July 4, 2018).
 
 The buttons from the example below will be flat with gray background color, white text, and a light gray border.
+
+*Note:* this control does not support setting the `FlatAppearance BorderColor` property to `Transparent`.
 
 ```xml
       <Button>
@@ -207,6 +209,8 @@ This only applies to the debug labels for now (Theme Engine Version 1.01), but h
 #### Textbox
 
 This only applies to the textbox on the bottom-right that shows the full path used for launching apps for now (Theme Engine Version 1.01), but here's an example of a textbox with a plum background and black text. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<Label>`. This textbox is just the standard Windows Forms textbox.
+
+*Note:* this control does not support `Transparent` as a value for `BackColor`.
 
 ```xml
       <TextBox>
