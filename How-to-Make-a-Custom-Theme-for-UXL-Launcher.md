@@ -137,7 +137,7 @@ The example theme will use the code presented above for buttons, but you could a
 
 The buttons from the example below will be flat with gray background color, white text, and a light gray border.
 
-*Note:* this control does not support setting the `FlatAppearance BorderColor` property to `Transparent`.
+**Note:** this control does not support setting the `FlatAppearance BorderColor` property to `Transparent`.
 
 ```xml
       <Button>
@@ -210,7 +210,7 @@ This only applies to the debug labels for now (Theme Engine Version 1.01), but h
 
 This only applies to the textbox on the bottom-right that shows the full path used for launching apps for now (Theme Engine Version 1.01), but here's an example of a textbox with a plum background and black text. You can paste this into the [custom theme colors template](#custom-theme-colors) presented above if you want to, between the `<Theme_Colors>` beginning and ending tag and after the closing tag for `<Label>`. This textbox is just the standard Windows Forms textbox.
 
-*Note:* this control does not support `Transparent` as a value for `BackColor`.
+**Note:** this control does not support `Transparent` as a value for `BackColor`.
 
 ```xml
       <TextBox>
