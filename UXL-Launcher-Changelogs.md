@@ -13,6 +13,7 @@ This wiki page contains the changelogs for UXL Launcher and acts as an archive. 
 ## Changelogs
 
 ### [UXL Launcher Version 3.2 Stable](https://github.com/DrewNaylor/UXL-Launcher/wiki/releases/tag/v3.2) - Released April 30, 2019
+([return to top](#top))
 
 I'm pleased to announce the release of UXL Launcher Version 3.2 Stable! It didn't take too long for most of the development of this version, but then some other projects delayed it, though it ended up better being delayed.
 
@@ -129,6 +130,7 @@ Many of the changes presented below have a related issue in the [Version 3.2 mil
     - Other: Debugger output messages have been updated.
 
 ### [UXL Launcher Version 3.2 Release Candidate 1](../releases/tag/v3.2-rc1) - Released April 16, 2019
+([return to top](#top))
 
 The release candidate for version 3.2 is finally here, and it only took 14 weeks and 3 days, give or take a few depending on how long it takes me to write this changelog. If all goes well with this release, UXL Launcher Version 3.2 Stable will be released two weeks after this release is available. If not, changes will be made, then it'll go up.
 
@@ -243,7 +245,8 @@ Many of the changes presented below have a related issue in the [Version 3.2 mil
 
 ---
 
-### [UXL Launcher Version 3.1 Stable](../releases/tag/v3.1) - Released July 10, 2018
+### [UXL Launcher Version 3.1 Stable](../releases/tag/v3.1) - Released July 10, 2018 
+([return to top](#top))
 
 Edit Oct 2, 2018: I've made an installer! Its checksum was added below and the file name is `UXL-Launcher_v3.1-Stable.exe`. The files included are the same as the ones in the zip file. I'll probably make an installer for 3.2 when it's out since most of the work is done now. The installer uses Inno Setup and was compiled [from this script](https://github.com/DrewNaylor/UXL-Launcher/blob/master/InstallerScripts/UXL-Launcher_v3.1-Stable.iss). Please note that this installer was tested on Windows 10, 1803, and Windows 7 SP1, and does <b>not</b> check for [.Net 4.6.1, so that'll have to be installed separately](https://www.microsoft.com/en-us/download/details.aspx?id=49981) if it isn't already. If you run into trouble with the installer, <b>please file an issue</b> on the [Issues tab](https://github.com/DrewNaylor/UXL-Launcher/issues) above.
 
@@ -384,6 +387,7 @@ Many of the changes presented below have a related issue in the [Version 3.1 mil
 ---
 
 ### [UXL Launcher Version 3.1 Release Candidate 1](../releases/tag/v3.1-rc1) - Released June 28, 2018
+([return to top](#top))
 
 After an entire one and a half years (1.5 years/18 months) of work with numerous delays (mostly from video editing, [HideSettingsPages](https://github.com/DrewNaylor/HideSettingsPages), and classes), the release of UXL Launcher Version 3.1 Release Candidate 1 is finally here! If all goes well, this will be the final 3.1 Stable release with few modifications. If you notice any major bugs that aren't mentioned in the [Known Issues](https://github.com/DrewNaylor/UXL-Launcher/labels/known%20issue) or [bug list](https://github.com/DrewNaylor/UXL-Launcher/issues?q=is%3Aopen+is%3Aissue+label%3Abug), please [report them in the Issues tab](https://github.com/DrewNaylor/UXL-Launcher/issues/new) and I will get around to fixing them if they're easy to run into.
 
@@ -513,6 +517,7 @@ Many of the changes presented below have a related issue in the [Version 3.1 mil
 ---
 
 ### [UXL Launcher Version 3.0 Stable](../releases/tag/v3.0) - Released December 23, 2016
+([return to top](#top))
 
 I am pleased to announce the release of UXL Launcher Version 3.0 Stable after three (3) months of work on this version alone! It's been almost three and a half years of work total on this app since I started working on Drew's App Launcher, the predecessor to UXL Launcher.
 
@@ -572,6 +577,7 @@ UXL Launcher Version 3.0 Changelog:
 ---
 
 ### [UXL Launcher Version 3.0 Release Candidate 1](../releases/tag/v3.0-rc1) - Released December 9, 2016
+([return to top](#top))
 
 I am pleased to announce the release of UXL Launcher version 3.0 Release Candidate 1 after three (3) months of work! If all goes well this will be the final 3.0 Stable release with few modifications. If you notice any major bugs that aren't mentioned in the [Known Issues](https://github.com/DrewNaylor/UXL-Launcher/labels/known%20issue), please report them in the [Issues tab](https://github.com/DrewNaylor/UXL-Launcher/issues).
 
