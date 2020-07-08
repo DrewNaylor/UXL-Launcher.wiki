@@ -4,6 +4,7 @@ This wiki page contains the changelogs for UXL Launcher and acts as an archive. 
 - [Top](#top)
 - [Table of Contents](#table-of-contents)
 - [Changelogs](#changelogs)
+  - [UXL Launcher Version 3.2 Release Candidate 1](#uxl-launcher-version-32-release-candidate-1---released-april-16-2019)
   - [UXL Launcher Version 3.1 Stable](#uxl-launcher-version-31-stable---released-july-10-2018)
   - [UXL Launcher Version 3.1 Release Candidate 1](#uxl-launcher-version-31-release-candidate-1---released-june-28-2018)
   - [UXL Launcher Version 3.0 Stable](#uxl-launcher-version-30-stable---released-december-23-2016)
@@ -11,7 +12,7 @@ This wiki page contains the changelogs for UXL Launcher and acts as an archive. 
 
 ## Changelogs
 
-### [UXL Launcher Version 3.2 Release Candidate 1](../releases/tag/v3.2-rc1) - Released April
+### [UXL Launcher Version 3.2 Release Candidate 1](../releases/tag/v3.2-rc1) - Released April 16, 2019
 
 The release candidate for version 3.2 is finally here, and it only took 14 weeks and 3 days, give or take a few depending on how long it takes me to write this changelog. If all goes well with this release, UXL Launcher Version 3.2 Stable will be released two weeks after this release is available. If not, changes will be made, then it'll go up.
 
