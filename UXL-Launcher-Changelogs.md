@@ -4,6 +4,7 @@ This wiki page contains the changelogs for UXL Launcher and acts as an archive. 
 - [Top](#top)
 - [Table of Contents](#table-of-contents)
 - [Changelogs](#changelogs)
+  - [UXL Launcher Version 3.2 Stable](#uxl-launcher-version-32-stable---released-april-30-2019)
   - [UXL Launcher Version 3.2 Release Candidate 1](#uxl-launcher-version-32-release-candidate-1---released-april-16-2019)
   - [UXL Launcher Version 3.1 Stable](#uxl-launcher-version-31-stable---released-july-10-2018)
   - [UXL Launcher Version 3.1 Release Candidate 1](#uxl-launcher-version-31-release-candidate-1---released-june-28-2018)
@@ -19,8 +20,8 @@ I'm pleased to announce the release of UXL Launcher Version 3.2 Stable! It didn'
 
 Please enjoy this version and its changelog. Version 3.2 contains a few [bug](https://github.com/DrewNaylor/UXL-Launcher/issues/126) [fixes](https://github.com/DrewNaylor/UXL-Launcher/issues/119), some [potentially major](https://github.com/DrewNaylor/UXL-Launcher/issues/128), and new features, but most importantly, Office 2019 is officially supported! In addition, files can be created from "File>New", and existing files can be opened from "File>Open...". There have also been a few places where code was cleaned up a bit, and two new themes were added. Important links, including links for more information on specific topics, are in the changelog below, so I'll let you read it.
 
-\---------------
-CHECKSUMS
+\---------------<br>
+CHECKSUMS<br>
 \~~~~~~~~~
 
 You can use Windows PowerShell to confirm the hash of the main UXL Launcher EXE file by running 
@@ -35,8 +36,8 @@ SHA-256 sum for "UXL-Launcher.exe" in the archive:
 SHA-256 sum for "UXL-Launcher_v3.2-Stable.exe" (the installer attached to this release):
 F21C959981FACD47388CA124D32180C27A17B54ED8ADE86D4718949872152550
 
-\---------------
-CHANGELOG
+\---------------<br>
+CHANGELOG<br>
 \~~~~~~~~~
 
 Below this text is the changelog. It compares UXL Launcher Version 3.1 Stable to UXL Launcher Version 3.2 Stable. Any changes made to the UXL Launcher Theme Engine are described in their own section after the rest of the changelog.
@@ -128,6 +129,8 @@ Many of the changes presented below have a related issue in the [Version 3.2 mil
     - Code cleanup: The theming code that goes through all the controls on the main window has now been merged into one code block. Instead of going through one groupbox, then the next, then the next, it now loops through all the controls in the main window's FlowLayoutPanel. This change might not be any faster, but it reduces duplicate code.
     - Other: Custom theme paths will only be shown in the debugger's output if a custom theme is currently being used.
     - Other: Debugger output messages have been updated.
+
+---
 
 ### [UXL Launcher Version 3.2 Release Candidate 1](../releases/tag/v3.2-rc1) - Released April 16, 2019
 ([return to top](#top))
