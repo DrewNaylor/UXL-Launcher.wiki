@@ -1,4 +1,4 @@
-This page gives an example on how to put a collapsible text thing into a list at the third indent and still have it work without breaking the rest of the page.
+This page gives an example on how to put a collapsible text thing into a list at the third indent and still have it work without breaking the rest of the page. If you wish to view it as raw text, append `.md` to the page's address.
 
 There are many changes to the theme engine in this pr, and I'm really glad this is finally ready to be merged.
 
