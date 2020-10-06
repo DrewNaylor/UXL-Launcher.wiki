@@ -1,9 +1,13 @@
-This wiki page contains the changelogs for UXL Launcher and acts as an archive. You can view the old changelogs [here](../wiki/old-changelogs). Each version header links to the corresponding release on GitHub.
+This wiki page contains the changelogs for UXL Launcher and acts as an archive. You can view the old changelogs [here](../wiki/old-changelogs). Each version header links to the corresponding release on GitHub. Versions after 3.2 Stable are in the `/docs/changelogs` directory.
 
 ## Table of Contents
 - [Top](#top)
 - [Table of Contents](#table-of-contents)
 - [Changelogs](#changelogs)
+  - [UXL Launcher Version 3.4 Release Candidate 1](https://github.com/DrewNaylor/UXL-Launcher/blob/master/docs/changelogs/v3.4-rc1.md)
+  - [UXL Launcher Version 3.3.1 Stable](https://github.com/DrewNaylor/UXL-Launcher/blob/master/docs/changelogs/v3.3.1.md)
+  - [UXL Launcher Version 3.3 Stable](https://github.com/DrewNaylor/UXL-Launcher/blob/master/docs/changelogs/v3.3.md)
+  - [UXL Launcher Version 3.3 Release Candidate 1](https://github.com/DrewNaylor/UXL-Launcher/blob/master/docs/changelogs/v3.3-rc1.md)
   - [UXL Launcher Version 3.2 Stable](#uxl-launcher-version-32-stable---released-april-30-2019)
   - [UXL Launcher Version 3.2 Release Candidate 1](#uxl-launcher-version-32-release-candidate-1---released-april-16-2019)
   - [UXL Launcher Version 3.1 Stable](#uxl-launcher-version-31-stable---released-july-10-2018)
