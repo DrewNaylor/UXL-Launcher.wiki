@@ -462,3 +462,79 @@ Removed:
 --  Removed another instance of "System.Diagnostics," this time in the 'WaitForRSSChangelog.vb" file.
 
 --  Deleted an extra Solution file from the 32-bit edition that wasn't really doing anything.
+
+## Drew's App Launcher Version 2.8.1 32-bit Edition - Released October 8, 2020
+
+Although I did say that version 2.8 would be the last update for 2.x, I found a security vulnerability in UXL Launcher that also affected this version, so I decided to fix it for those who still use it. Along the way I changed some other stuff so it looks and runs better. I hope this update works as a base in case anyone else were to fork it in the future and build off it. Unless there's a major issue, I won't directly work on any future updates to the 2.x series.
+
+SHA256 sum for "MSOfficeAppLauncher.exe" in the archive:
+D15A22A48DC3FEF9339F8ABF9CB504A9BF4556CE77D16D21F3D658E16C98C102
+
+You can use Windows PowerShell to confirm the hash of the main Drew's App Launcher EXE file by running
+`Get-FileHash .\MSOfficeAppLauncher.exe -Algorithm SHA256` in the folder you extracted the archive to and comparing the output to my sum listed below. HowToGeek has a nice [article on this](https://www.howtogeek.com/67241/htg-explains-what-are-md5-sha-1-hashes-and-how-do-i-check-them/), but the Windows section is a bit further down on the page.
+
+Below this text is the changelog. It compares versions 2.8 and 2.8.1 directly. If you want to review the changes directly, you can go here:  https://github.com/DrewNaylor/MSOfficeAppLauncherNext32/compare/v2.8...v2.8.1
+
+## Changelog
+
+### Fixed
+
+== **Security vulnerability**: It used to be possible to change `My.Settings.officeDriveLocation` to something like `https://google.com/search?q=`, which would take users to a Google search. This has been fixed by checking the length of the setting, and if it's not equal to 1, changing it back to `C` before using it to launch stuff, on startup, and when opening the Options window. (Text copied from UXL Launcher 3.4 RC1 changelog.)
+
+More details copied from the UXL Launcher 3.4 RC1 changelog:
+Before I get into the main paragraph, **this version fixes a security vulnerability where the `officeDriveLocation` could be set to something like `https://google.com/search?q=`, which would result in the user being sent to a Google search for whatever app they clicked on, or worse**. This is now fixed, and I **highly** recommend updating to this version. It should be safe to update to the release candidate version as there shouldn't be too many changes between now and the final. There will be a 3.3.1 update published for those who want a stable version with this fix. While most people probably wouldn't run into that issue, it's still something that needs to be solved as **the config file the app ships with could be modified too; it's not just the one in `LocalAppData` that's a concern**.
+
+### Added
+
+++  There's now a proper error handler in case the app that's clicked on can't be found. This error handler kinda works like the one in UXL Launcher in that the buttons that are clicked pass the EXE file and the button text to it so it can launch the program, and if necessary, the messagebox can tell the user what's going on. Example messagebox text:
+```text
+---------------------------
+Couldn't find Microsoft InfoPath 2010
+---------------------------
+We couldn't find Microsoft InfoPath 2010 in "C:\Program Files\Microsoft Office\Office14\".
+Please change your drive letter in the Options window, use Drew's App Launcher 64-bit Edition,
+or upgrade to UXL Launcher (if you can) instead.
+---------------------------
+OK   
+---------------------------
+```
+
+++ The Office drive location textbox is now selected after resetting its text to `C` in case an unexpected character is typed into it.
+
+### Modified or Changed
+
+//  Drew's Modification Exception has been updated to version 1.1. The only things that changed in this version were contact details being updated, a line that allows people to create their own Exception using mine as an example was added, and the "by" years were updated to be "2015-2017, 2020" from "2015+". It seems as though I updated it in version 2.8, so I guess that version can be retroactively considered the "v2.8 Exception" to differentiate it from the original.
+
+//  Copyright years have been updated from "2013-2016" to "2013-2017, 2020" (I worked on it a little in early 2017).
+
+//  The URL telling people where to get a copy of the Exception in the code's boilerplate section has been changed to point to the `LICENSE.txt` file in the repository.
+
+//  Any URLs pointing to my old website have been updated to https://drew-naylor.com.
+
+//  Icons were updated to [applauncher-icons v3.0](https://github.com/DrewNaylor/applauncher-icons/releases/tag/v3.0).
+
+//  Version history buttons now go to the releases page rather than the releases atom feed. Firefox removed support for loading feeds at some point, so that made these buttons almost useless.
+
+//  Resized picture boxes so they're now 50x50.
+
+//  Moved picture boxes closer to the buttons in the `Potentially Unused Applications` groupbox.
+
+//  Button text updated to match more recent versions of UXL Launcher.
+
+//  Text in the About and Notes textboxes has been updated.
+
+//  "General Options..." is now simply "Options...".
+
+//  Saving the changelog display mode setting now directly uses the `.Checked` state of the checkbox instead of doing an `If...Then` statement.
+
+//  Clearing the Office drive location textbox now replaces the textbox text with `String.Empty`.
+
+//  Slightly updated the readme with stuff like the deprecation notice.
+
+//  Updated assembly title from "MSOffice2010AppLauncherNext" to "Drew's App Launcher for Office 2010 (32-bit Edition)".
+
+### Removed
+
+--  Deleted a bunch of unused files and code that were just taking up space. This, along with updating the icons, brought the EXE file's size down to about 140 KB from around 850 KB.
+
+--  Deleted the unused setting, `defaultOfficeDriveLocation`.
